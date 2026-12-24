@@ -29,7 +29,7 @@ The tables describe no single speaker.
 
 To the extent this data is a work adapted from the recordings, it is offered
 under the same licence, CC BY-SA 4.0. This applies equally to the copy of
-the data in `single/holly.h` and in the compiled programs. The
+the data in the compiled programs. The
 dataset's authors have not endorsed Holly.
 
 ## Three voice settings: LibriSpeech

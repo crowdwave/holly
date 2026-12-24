@@ -13,11 +13,12 @@
 #include <stdint.h>
 #include "../include/holly.h"
 
-extern uint32_t _estack, _sidata, _sdata, _edata, _sbss, _ebss;
+extern uint32_t _sstack, _estack, _sidata, _sdata, _edata, _sbss, _ebss;
 
 /* --- semihosting (ARM "Semihosting for AArch32 and AArch64", 2.0) --- */
 #define SYS_OPEN  0x01
 #define SYS_CLOSE 0x02
+#define SYS_WRITE0 0x04
 #define SYS_WRITE 0x05
 #define SYS_GET_CMDLINE 0x15
 #define SYS_EXIT  0x18
@@ -68,6 +69,30 @@ static void pcm_cb(void *user, const int16_t *pcm, unsigned n)
 static holly_t engine;
 static char cmdline[1024];
 
+/* The stack below the caller is filled with a pattern; what the engine overwrites is what it used. */
+#define PAINT 0xC5C5C5C5u
+static void paint_stack(void)
+{
+    uint32_t *word = &_sstack;
+    const uint32_t *top;
+    __asm__ volatile("mov %0, sp" : "=r"(top));     /* nothing below it is in use */
+    while (word < top)
+        *(volatile uint32_t *)word++ = PAINT;
+}
+
+static void report_stack(void)
+{
+    char line[] = "stack used: 00000 bytes\n";
+    const uint32_t *word = &_sstack;
+    unsigned used, digit;
+    while (word < &_estack && *word == PAINT)
+        word++;
+    used = (unsigned)(&_estack - word) * sizeof *word;
+    for (digit = 16; digit >= 12; digit--, used /= 10u)
+        line[digit] = (char)('0' + used % 10u);
+    semihost(SYS_WRITE0, line);
+}
+
 static void run(void)
 {
     uint32_t args[2] = { (uint32_t)cmdline, sizeof cmdline - 1 };
@@ -81,6 +106,7 @@ static void run(void)
         phoneme_mode = 1;
         text += 3;
     }
+    paint_stack();
     out_fd = sh_open("qemu_out.raw", 5);   /* "wb" */
     if (holly_init(&engine, 24000) != 0)
         sh_exit(2);
@@ -88,6 +114,7 @@ static void run(void)
         holly_speak_phonemes(&engine, text, pcm_cb, 0, 0);
     else
         holly_speak_text(&engine, text, pcm_cb, 0);
+    report_stack();
     {
         uint32_t a = (uint32_t)out_fd;
         semihost(SYS_CLOSE, &a);

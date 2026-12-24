@@ -11,7 +11,7 @@ desktop computer or inside a microcontroller.
 | **Size** | 58.6 KB of ROM and 8.0 KB of RAM on an ARM Cortex-M4F |
 | **Speed** | About 300 times faster than real time on one core of a 2020 desktop PC (Intel i9-10900KF) |
 | **Output** | 16-bit mono, 8,000 to 48,000 samples a second |
-| **Language** | C99, usable from C++; also as [one header file](single/holly.h) |
+| **Language** | C99, usable from C++ |
 | **Licence** | MIT for the code; the voice data has [its own terms](#training-data-and-licences) |
 
 Holly is a *formant* synthesiser: she calculates speech from a model of the
@@ -130,18 +130,14 @@ marks as `'` and `"`, not the curly kind.
 
 ## Using Holly in your own program
 
-The easiest way is the single file, [`single/holly.h`](single/holly.h). Copy
-it into your project. In **exactly one** C file, write:
+Add the eight engine files listed in [BUILD.md](BUILD.md#in-your-own-project) to
+your build, put `include/` on the include path, and include one header, from C
+or C++. Holly passes you the speech in 5-millisecond pieces, and you decide
+where they go:
 
 ```c
-#define HOLLY_IMPLEMENTATION
 #include "holly.h"
-```
 
-Any other file, C or C++, just includes it. Holly passes you the speech in
-5-millisecond pieces, and you decide where they go:
-
-```c
 static holly_t voice;       /* all the memory she uses: about 8 KB */
 
 static void on_pcm(void *user, const int16_t *samples, unsigned count)
@@ -166,15 +162,15 @@ WAV file.
 | `holly_reset` | Clear the voice's state before unrelated speech |
 
 The calls return when all the speech has been passed on. Each `holly_t` is
-independent, so several can be used at once. To use the separate source files
-instead, see [BUILD.md](BUILD.md).
+independent, so several can be used at once.
 
 ### What the hardware needs
 
 - A 32-bit or larger processor with IEEE 754 floating point. The code checks
   this when it compiles. Without floating-point hardware she may be too slow
   for live speech; this has not been measured.
-- About 60 KB of ROM and 8 KB of RAM, plus stack.
+- About 60 KB of ROM and 8 KB of RAM, plus about 2.3 KB of stack (measured in
+  an emulator).
 
 ## How it works
 
@@ -248,7 +244,6 @@ settled, so take advice if it matters to your product.
 | Path | Contents |
 |---|---|
 | `include/`, `src/` | The engine and the command-line program |
-| `single/holly.h` | The engine as one file, generated from the above |
 | `examples/` | A small program that uses it |
 | `samples/` | Speech made by Holly |
 | `tests/`, `tools/` | Tests, and the scripts for sizes and releases |

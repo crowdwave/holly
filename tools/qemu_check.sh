@@ -7,6 +7,7 @@
 # up); the script never deletes anything.  The directory is printed so a
 # failure can be inspected.
 set -e
+STACK_LIMIT=3072    # bytes: three quarters of the stack in tools/rom.ld
 ELF="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
 HOST="$(cd "$(dirname "$2")" && pwd)/$(basename "$2")"
 TEXT="The quick brown fox jumps over the lazy dog. Is this a question? One, two, three."
@@ -31,6 +32,15 @@ for k in text phon; do
         echo "qemu-check $k: identical ($(wc -c < "$k/qemu_out.raw" | tr -d ' ') bytes)"
     else
         echo "qemu-check $k: DIFFER or missing (see $QDIR/$k)"
+        status=1
+    fi
+    # tools/rom.ld gives the stack 4096 bytes, and below it lies the engine's own memory: a stack that outgrew it
+    # would corrupt the voice without a word
+    used=$(sed -n 's/.*stack used: 0*\([0-9]*\) bytes.*/\1/p' "$k/qemu.log")
+    if [ -n "$used" ] && [ "$used" -le "$STACK_LIMIT" ]; then
+        echo "qemu-check $k: $used bytes of stack (limit $STACK_LIMIT)"
+    else
+        echo "qemu-check $k: stack ${used:-not reported}, limit $STACK_LIMIT"
         status=1
     fi
 done

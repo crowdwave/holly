@@ -1,7 +1,5 @@
-/* Speaks one sentence into hello.wav with the one-file engine.
- *   cc -O2 -ffp-contract=off -I../single hello.c -o hello */
+/* Speaks one sentence into hello.wav.  BUILD.md says how to compile it with the engine. */
 #include <stdio.h>
-#define HOLLY_IMPLEMENTATION
 #include "holly.h"
 
 #define RATE 24000u

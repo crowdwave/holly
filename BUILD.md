@@ -24,15 +24,15 @@ build/holly --text "Good morning." --wav hello.wav
 Holly is ten C files and needs no configuration. Any C99 compiler will do:
 
 ```sh
-cc -std=c99 -O2 -ffp-contract=off src/*.c -o holly
+cc -std=c99 -Os -ffp-contract=off src/*.c -o holly
 ```
 
 On Windows with MinGW-w64, or with [Zig](https://ziglang.org), which includes
 a C compiler:
 
 ```sh
-gcc -std=c99 -O2 -ffp-contract=off src/*.c -o holly.exe
-zig cc -std=c99 -O2 -ffp-contract=off src/*.c -o holly.exe
+gcc -std=c99 -Os -ffp-contract=off src/*.c -o holly.exe
+zig cc -std=c99 -Os -ffp-contract=off src/*.c -o holly.exe
 ```
 
 In `cmd.exe` and PowerShell, `src/*.c` may need to be written out as the ten
@@ -44,27 +44,20 @@ Holly works without it, but the samples may differ slightly. Do not use
 
 ## In your own project
 
-### One file
-
-Copy `single/holly.h` and follow the
-[README](README.md#using-holly-in-your-own-program). To build the example:
-
-```sh
-cc -O2 -ffp-contract=off -Isingle examples/hello.c -o hello
-./hello                     # writes hello.wav
-```
-
-`make single` regenerates the header from `src/` and `include/` and checks
-that it produces the same speech. It needs `python3` and `unifdef` (included
-with macOS; `sudo apt install unifdef` on Debian and Ubuntu).
-
-### Separate files
-
 Compile these eight files and put `include/` on the include path:
 
 ```
 src/dsp.c src/phonemes.c src/synth.c src/prosody.c
 src/movement_tables.c src/text.c src/text_rules.c src/holly.c
+```
+
+To build the example:
+
+```sh
+cc -std=c99 -Os -ffp-contract=off -Iinclude examples/hello.c src/dsp.c \
+    src/phonemes.c src/synth.c src/prosody.c src/movement_tables.c \
+    src/text.c src/text_rules.c src/holly.c -o hello
+./hello                     # writes hello.wav
 ```
 
 `src/main.c` and `src/wav.c` are only for the command-line program.
@@ -92,23 +85,38 @@ matter are:
 
 The ARM build has been run in an emulator, not timed on a real chip.
 
-## Tests
+## Checks
 
 ```sh
 make test                   # needs python3
-make check                  # everything below
+make check                  # everything below, in about 20 seconds
 ```
 
 | Target | Checks | Also needs |
 |---|---|---|
-| `test` | The arithmetic, WAV writer, 4,351 pronunciations, odd and over-long input, and the command line | `python3` |
-| `single` | The one-file version matches, and works from C and C++ | `python3`, `unifdef` |
-| `lint` | Static analysis | `cppcheck` |
+| `test` | The arithmetic, WAV writer, 4,351 pronunciations and command line; 900 random or damaged inputs; and that the speech matches `tests/golden.txt` sample for sample | `python3` |
 | `sanitize` | The tests again, watching for memory errors and undefined behaviour | |
-| `standards` | The code as C11, C17 and C23, and the header from C++ | as `single` |
+| `lint` | Static analysis | `cppcheck` |
 | `analyze` | gcc's path analysis of the ARM build | `arm-none-eabi-gcc` |
-| `arm` | ROM limit | `arm-none-eabi-gcc` |
-| `qemu-check` | The ARM build makes exactly the same samples as the desktop one | `qemu-system-arm` |
+| `standards` | The code as C11, C17 and C23; the public header from C++; the example using only the public header | |
+| `qemu-check` | The ARM build makes exactly the same speech as the desktop one, in under 64 KB of ROM and 3 KB of stack | `arm-none-eabi-gcc`, `qemu-system-arm` |
+| `scripts` | The shell and Python scripts | `shellcheck`, `uvx` |
+| `secrets` | No password or key anywhere in the history | `gitleaks` |
+
+`make check` runs them all at once, with a log for each in `build/gate/`. A
+check whose tool is missing counts as a failure.
+
+If you mean to change how Holly sounds, `make golden` records the new speech.
+
+To run the checks automatically in your clone:
+
+```sh
+make hooks
+```
+
+Each commit then has the quick ones, and is refused if it adds a file over
+1 MB, a password, or a path from your own computer. Each push has all of them,
+unless it changes only documents or samples.
 
 Warnings are errors, and the full list is at the top of the `Makefile`.
 
@@ -120,7 +128,9 @@ Warnings are errors, and the full list is at the top of the `Makefile`.
 sh tools/release.sh
 ```
 
-This writes an archive for each platform, with checksums, to `dist/`. It uses
+This runs every check, then writes an archive for each platform, with
+checksums and a table of sizes, to `dist/`. It refuses to run with uncommitted
+changes. Programs are built for size (`-Os`). It uses
 Zig to build for every platform from one machine. Install
 [uv](https://docs.astral.sh/uv/) and the script fetches Zig for that run, or
 set `ZIG` to the path of your own copy. The macOS program is built only on a

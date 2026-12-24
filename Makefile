@@ -1,13 +1,15 @@
 # Holly build (BUILD.md).
 #   make            host binary build/holly
 #   make test       host unit tests
-#   make single     the engine as one header, single/holly.h, regenerated and checked against the host binary
 #   make lint       cppcheck over every source
+#   make scripts    shellcheck and ruff over every script
+#   make secrets    gitleaks over the whole history
 #   make sanitize   the tests again under the address and undefined-behaviour sanitizers
 #   make standards  the sources as C11, C17 and C23, and the public header as C++
 #   make analyze    gcc's path-sensitive analyzer over the engine, as built for the target
 #   make arm        Cortex-M4F size build + size report
-#   make check      every gate (BUILD.md describes each)
+#   make check      every gate, the independent ones at once (BUILD.md describes each)
+#   make hooks      run the gates before every commit and push from this clone
 
 CC      ?= cc
 ARMCC   ?= arm-none-eabi-gcc
@@ -26,7 +28,8 @@ GCC_WARN = -Wlogical-op -Wduplicated-cond -Wduplicated-branches -Wjump-misses-in
            -Wshift-overflow=2 -Wshift-negative-value -Wstrict-overflow=2
 # No FMA contraction and no fast-math: host and target PCM must be bit-identical.
 FPFLAGS = -ffp-contract=off -fno-fast-math
-CFLAGS  ?= -O2 $(STD) $(WARN) $(FPFLAGS)
+# For size: the voice runs hundreds of times faster than speech either way.
+CFLAGS  ?= -Os $(STD) $(WARN) $(FPFLAGS)
 # Where the host binary and the tests are built: `make sanitize` builds a second set of its own.
 BUILD   ?= build
 
@@ -38,7 +41,7 @@ all: $(BUILD)/holly
 $(BUILD):
 	mkdir -p $(BUILD)
 
-$(BUILD)/holly: $(HOST_SRC) include/holly.h src/*.h | $(BUILD)
+$(BUILD)/holly: $(HOST_SRC) include/*.h src/*.h Makefile | $(BUILD)
 	$(CC) $(CFLAGS) -o $@ $(HOST_SRC)
 
 # ---- Cortex-M4F deployment build ------------------------------------
@@ -79,19 +82,14 @@ test: $(BUILD)/holly
 	$(CC) $(CFLAGS) -o $(BUILD)/test_phonemes tests/test_phonemes.c src/phonemes.c $(TEST_LIBS)
 	$(CC) $(CFLAGS) -o $(BUILD)/test_text tests/test_text.c $(ENGINE_SRC) $(TEST_LIBS)
 	$(BUILD)/test_dsp && $(BUILD)/test_wav && $(BUILD)/test_phonemes && $(BUILD)/test_text
-	sh tests/test_cli.sh $(BUILD)/holly
+	$(CC) $(CFLAGS) -o $(BUILD)/test_fuzz tests/test_fuzz.c $(ENGINE_SRC)
+	$(BUILD)/test_fuzz tests/utterances.txt
+	sh tests/test_cli.sh $(BUILD)/holly $(BUILD)/cli_test
+	sh tests/test_golden.sh $(BUILD)/holly $(BUILD)/cli_test
 
-# The engine as one header, single/holly.h, and the proof that it is the same engine.
-SINGLE = single
-single: $(BUILD)/holly
-	mkdir -p $(BUILD)/single
-	python3 tools/single_header.py $(SINGLE)/holly.h
-	$(CC) $(CFLAGS) -I$(SINGLE) examples/hello.c -o $(BUILD)/single/hello
-	cd $(BUILD)/single && ./hello
-	$(CC) $(CFLAGS) -I$(SINGLE) -c tests/test_single.c -o $(BUILD)/single/test_single.o
-	$(CXX) -std=c++17 -Wall -Wextra -Werror -I$(SINGLE) -c tests/test_single_second.cpp -o $(BUILD)/single/second.o
-	$(CXX) -o $(BUILD)/single/test_single $(BUILD)/single/test_single.o $(BUILD)/single/second.o
-	sh tests/test_single.sh $(BUILD)/single/test_single $(BUILD)/holly $(BUILD)/single/test_single.o
+# After a deliberate change to the voice.
+golden: $(BUILD)/holly
+	sh tests/test_golden.sh $(BUILD)/holly $(BUILD)/cli_test --record
 
 # ---- code quality gates (BUILD.md) --------------------------------------------
 # cppcheck: defects, not style.  A finding is fixed, or suppressed at its line under a comment giving the reason.
@@ -107,10 +105,11 @@ sanitize:
 	$(MAKE) test BUILD=build/sanitize CFLAGS="-O1 $(STD) $(WARN) $(FPFLAGS) $(SANITIZE)"
 
 # The sources mean the same under the later standards, and a C++ program can include and link the public header
-# with nothing of the tree on its include path but copies of the two files under include/.
-standards: single | $(BUILD)
+# with nothing of the tree on its include path but copies of the two files under include/.  The example is built
+# the same way, so it can use nothing but the public API.
+standards: | $(BUILD)
 	for std in c11 c17 c2x; do \
-	    $(CC) -std=$$std $(WARN) $(FPFLAGS) -I$(SINGLE) -fsyntax-only $(HOST_SRC) tests/*.c || exit 1; done
+	    $(CC) -std=$$std $(WARN) $(FPFLAGS) -fsyntax-only $(HOST_SRC) tests/*.c || exit 1; done
 	mkdir -p $(BUILD)/cxx/installed
 	cp include/holly.h include/holly_state.h $(BUILD)/cxx/installed/
 	printf '#include "holly.h"\nint main() { static holly_t engine; return holly_init(&engine, HOLLY_RATE_MIN); }\n' \
@@ -118,8 +117,10 @@ standards: single | $(BUILD)
 	$(CXX) -std=c++17 -Wall -Wextra -Werror -I$(BUILD)/cxx/installed -c $(BUILD)/cxx/header_check.cpp -o $(BUILD)/cxx/header_check.o
 	for f in $(ENGINE_SRC); do \
 	    $(CC) $(CFLAGS) -c $$f -o $(BUILD)/cxx/$$(basename $$f .c).o || exit 1; done
-	$(CXX) -o $(BUILD)/cxx/header_check $(BUILD)/cxx/*.o
+	$(CXX) -o $(BUILD)/cxx/header_check $(BUILD)/cxx/header_check.o $(patsubst src/%.c,$(BUILD)/cxx/%.o,$(ENGINE_SRC))
 	$(BUILD)/cxx/header_check
+	$(CC) $(CFLAGS) -I$(BUILD)/cxx/installed -o $(BUILD)/cxx/hello examples/hello.c $(ENGINE_SRC)
+	cd $(BUILD)/cxx && ./hello
 
 # gcc's analyzer follows paths through the code (null dereference, use of an uninitialised value, out-of-bounds
 # access) in the configuration the target runs.
@@ -127,12 +128,23 @@ analyze: | $(BUILD)
 	for f in $(ARM_ENGINE) src/text_rules.c; do \
 	    $(ARMCC) $(ARMFLAGS) -fanalyzer -c $$f -o $(BUILD)/analyze.o || exit 1; done
 
-# The fast gates.
-precommit: test lint
+# The scripts: shellcheck, and ruff at a fixed version so that every machine finds the same.
+RUFF = uvx ruff@0.17.5
+scripts:
+	shellcheck tools/*.sh tests/*.sh tools/githooks/*
+	$(RUFF) format --check --line-length 120 tools
+	$(RUFF) check --line-length 120 tools
 
-check: all test single lint sanitize standards analyze arm qemu-check
+secrets:
+	gitleaks git --no-banner --log-level error .
+
+check:
+	sh tools/gate.sh full
+
+hooks:
+	git config core.hooksPath tools/githooks
 
 clean:
 	rm -rf build
 
-.PHONY: all single arm arm-profile qemu-check precommit test lint sanitize standards analyze check clean
+.PHONY: all golden arm arm-profile qemu-check test lint scripts secrets sanitize standards analyze check hooks clean

@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """ROM/RAM accounting for the Cortex-M4F build.
 
 usage: python3 tools/bench_size.py build/holly_arm.elf build/arm.map build/arm.size [--limit BYTES] [--profile NAME]
@@ -8,7 +7,10 @@ any libgcc helpers they pull in.  The harness object (arm_stub.c) is listed
 but excluded.  RAM = .data + .bss (+ the stack the linker script reserves).
 Exit status 1 if --limit is given and the engine ROM exceeds it.
 """
-import re, sys, subprocess, os
+
+import os
+import re
+import sys
 
 OBJDUMP = os.environ.get("ARMOBJDUMP", "arm-none-eabi-objdump")
 NM = os.environ.get("ARMNM", "arm-none-eabi-nm")
@@ -87,7 +89,9 @@ def main():
     sz = os.path.getsize(elf)
     print(f"ELF file size (unstripped, secondary metric):      {sz} bytes")
     if limit is not None:
-        print(f"limit for {profile}: {limit} bytes -> {'OK' if rom_engine <= limit else 'EXCEEDED by %d' % (rom_engine - limit)}")
+        print(
+            f"limit for {profile}: {limit} bytes -> {'OK' if rom_engine <= limit else f'EXCEEDED by {rom_engine - limit}'}"
+        )
         if rom_engine > limit:
             sys.exit(1)
 

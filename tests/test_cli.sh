@@ -3,7 +3,7 @@
 # phoneme mode, every corpus line renders, written forms, homographs.
 set -e
 BIN="$1"
-OUT=build/cli_test
+OUT="$2"
 mkdir -p "$OUT"
 "$BIN" --text "Hello, this is a new tiny voice." --wav "$OUT/a.wav"
 "$BIN" --text "Hello, this is a new tiny voice." --wav "$OUT/b.wav"
