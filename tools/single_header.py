@@ -38,6 +38,8 @@ NOTICE = """/*
  * from them, they are offered under the same licence.  The pronunciation data (holly_g2p_*) was derived from Britfone,
  * copyright (c) 2017 Jose Llarena (MIT); the Carnegie Mellon University Pronouncing Dictionary, copyright (C)
  * 1993-2015 Carnegie Mellon University; and, for word frequencies, FrequencyWords by Hermit Dave (CC BY-SA 4.0).
+ * Three voice settings (HOLLY_VOICE_RQ, _BREATH_DB, _BW_SCALE) were chosen with recordings from LibriSpeech
+ * (https://www.openslr.org/12/, Panayotov and others 2015, CC BY 4.0).
 %s */
 """
 

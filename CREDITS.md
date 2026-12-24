@@ -32,6 +32,16 @@ under the same licence, CC BY-SA 4.0. This applies equally to the copy of
 the data in `single/holly.h` and in the compiled programs. The
 dataset's authors have not endorsed Holly.
 
+## Three voice settings: LibriSpeech
+
+`VOICE_RQ`, `VOICE_BREATH_DB` and `VOICE_BW_SCALE` in `src/synth.c` were chosen
+with the help of recordings of one speaker (422, `dev-clean`) from LibriSpeech:
+Vassil Panayotov, Guoguo Chen, Daniel Povey and Sanjeev Khudanpur,
+"Librispeech: an ASR corpus based on public domain audio books", ICASSP 2015,
+<https://www.openslr.org/12/>, CC BY 4.0
+(<https://creativecommons.org/licenses/by/4.0/>). Changes made: the recordings
+were only measured, and reduced to these three numbers.
+
 ## Pronunciation
 
 `src/text_rules.c` was trained on, and `tests/g2p_expected.txt` lists words

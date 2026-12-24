@@ -190,10 +190,23 @@ text -> words -> phonemes -> timing and pitch -> movements -> sound
 5. **Sound.** A model of the vocal cords and a noise source are passed through
    filters set to those resonances (`src/synth.c`).
 
-The tables were made beforehand: they were adjusted automatically until the
-synthesiser's output came as close as it could to recordings of real speakers.
-The tools that did this are not part of this repository. No neural network is
-used when Holly speaks.
+## How she was trained
+
+There is no neural network. The tables were made beforehand, in four jobs:
+
+1. **Pronunciation:** decision trees learned British spelling-to-sound rules
+   from open dictionaries.
+2. **Timing:** the length of each sound was fitted to 194,739 sounds found in
+   the recordings.
+3. **Pitch:** a small tree learned how pitch rises and falls, from 78,997 vowels.
+4. **Voice:** a copy of the synthesiser spoke the same words as the recordings.
+   Its 68,040 settings were nudged 6,000 times to bring its sound closer to
+   theirs, ignoring differences too quiet to hear.
+
+The final version was then chosen by ear and packed to half its size without
+changing the sound. **[TRAINING.md](TRAINING.md)** has the full account: data,
+methods, every setting, results and what did not work. The training scripts
+themselves are not in this repository.
 
 ## Training data and licences
 
@@ -214,6 +227,7 @@ of them, and no recordings are included here.
 | [Britfone](https://github.com/JoseLlarena/Britfone), Jose Llarena | British pronunciations | MIT |
 | [CMUdict](https://github.com/cmusphinx/cmudict), Carnegie Mellon University | Extra words, converted to British | BSD-style |
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords), Hermit Dave | How common each word is | CC BY-SA 4.0 |
+| [LibriSpeech](https://www.openslr.org/12/), one American speaker | Three general voice settings from an earlier version | CC BY 4.0 |
 
 **What this means for you.** The code is under the [MIT licence](LICENSE):
 use it for anything, and keep the copyright notice. The voice and
@@ -234,6 +248,7 @@ settled, so take advice if it matters to your product.
 | `samples/` | Speech made by Holly |
 | `tests/`, `tools/` | Tests, and the scripts for sizes and releases |
 | [BUILD.md](BUILD.md) | Building, testing and releasing |
+| [TRAINING.md](TRAINING.md) | How the voice was made |
 | [CREDITS.md](CREDITS.md), `licenses/` | Data sources, papers and licences |
 
 Bug reports are welcome, especially mispronounced words: please give the

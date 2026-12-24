@@ -15,7 +15,7 @@ FLAGS="-std=c99 -O2 -Wall -Wextra -Werror -ffp-contract=off -fno-fast-math -s"
 
 pack() {        # pack PLATFORM PROGRAM: the program with its licences and instructions
     dir=$OUT/holly-$VERSION-$1
-    cp README.md LICENSE CREDITS.md "$dir/"
+    cp README.md TRAINING.md LICENSE CREDITS.md "$dir/"
     cp -R licenses "$dir/"
     case $1 in
         windows-*) (cd "$OUT" && python3 -m zipfile -c "holly-$VERSION-$1.zip" "holly-$VERSION-$1") ;;
