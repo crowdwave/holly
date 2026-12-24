@@ -33,13 +33,13 @@ Download the program for your computer from the
 
 | Computer | File ending | Program size | Download size |
 |---|---|---:|---:|
-| Mac, Apple silicon or Intel (macOS 11 or later) | `macos-universal.tar.gz` | 216.4 KB | 148.9 KB |
-| Windows, most PCs | `windows-x86_64.zip` | 137.2 KB | 111.8 KB |
-| Windows on ARM | `windows-arm64.zip` | 88.6 KB | 86.9 KB |
-| Linux, most PCs | `linux-x86_64.tar.gz` | 123.1 KB | 105.0 KB |
-| Linux, 64-bit ARM (Raspberry Pi with a 64-bit system) | `linux-arm64.tar.gz` | 129.0 KB | 110.5 KB |
-| Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 117.0 KB | 102.2 KB |
-| Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 120.7 KB | 109.5 KB |
+| Mac, Apple silicon or Intel (macOS 11 or later) | `macos-universal.tar.gz` | 232.7 KB | 157.3 KB |
+| Windows, most PCs | `windows-x86_64.zip` | 141.3 KB | 115.8 KB |
+| Windows on ARM | `windows-arm64.zip` | 92.7 KB | 90.9 KB |
+| Linux, most PCs | `linux-x86_64.tar.gz` | 127.1 KB | 109.2 KB |
+| Linux, 64-bit ARM (Raspberry Pi with a 64-bit system) | `linux-arm64.tar.gz` | 133.0 KB | 114.6 KB |
+| Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 121.0 KB | 106.7 KB |
+| Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 124.6 KB | 113.3 KB |
 
 Sizes are for version 1.1.1, with 1 KB as 1,000 bytes. The Mac download holds
 two programs in one file, for Apple silicon and for Intel, so it works on
