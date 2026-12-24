@@ -40,18 +40,20 @@ Download the program for your computer from the
 
 | Computer | File ending | Program size | Download size |
 |---|---|---:|---:|
-| Mac, Apple silicon or Intel (macOS 11 or later) | `macos-universal.tar.gz` | 252.0 KB | 154.2 KB |
-| Windows, most PCs | `windows-x86_64.zip` | 166.9 KB | 116.9 KB |
-| Windows on ARM | `windows-arm64.zip` | 96.8 KB | 84.4 KB |
-| Linux, most PCs | `linux-x86_64.tar.gz` | 138.3 KB | 104.9 KB |
-| Linux, 64-bit ARM (Raspberry Pi with a 64-bit system) | `linux-arm64.tar.gz` | 140.3 KB | 109.1 KB |
-| Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 129.2 KB | 100.8 KB |
-| Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 139.9 KB | 112.2 KB |
+| Mac, Apple silicon or Intel (macOS 11 or later) | `macos-universal.tar.gz` | 216.4 KB | 150.3 KB |
+| Windows, most PCs | `windows-x86_64.zip` | 137.7 KB | 112.8 KB |
+| Windows on ARM | `windows-arm64.zip` | 89.1 KB | 88.0 KB |
+| Linux, most PCs | `linux-x86_64.tar.gz` | 123.5 KB | 106.1 KB |
+| Linux, 64-bit ARM (Raspberry Pi with a 64-bit system) | `linux-arm64.tar.gz` | 129.4 KB | 111.5 KB |
+| Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 117.4 KB | 103.3 KB |
+| Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 121.1 KB | 110.5 KB |
 
-Sizes are for version 1.0.0, with 1 KB as 1,000 bytes. Each program holds the
-whole voice. It is larger than the 58.6 KB engine because it also has the
-command-line options, WAV writing and, on Linux and Windows, C library code
-built in. The Mac file holds two programs, one for each kind of Mac.
+Sizes are for version 1.0.1, with 1 KB as 1,000 bytes. Each program holds the
+whole voice. The engine itself is 58.6 KB when compiled for a small ARM
+microcontroller. Computer programs are larger: their machine code is less
+compact, and they also hold the command-line options, WAV writing and, on Linux
+and Windows, C library code. (The source code, as text, is about 340 KB.)
+The Mac file holds two programs, one for each kind of Mac.
 
 The Mac and Linux programs have been checked to produce identical speech. The
 Windows ones have been built but not yet tested on Windows.
