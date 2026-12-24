@@ -1,9 +1,9 @@
 # Holly
 
 **British English text-to-speech (TTS) in about 150 KB.** Holly turns ordinary
-text into speech with one small program and no other files. She is written in
+text into speech with one small program and no other files. It is written in
 plain C99 and needs no operating system, libraries, memory allocation, internet
-connection or neural network. She runs on a desktop computer or inside a
+connection or neural network. It runs on a desktop computer or inside a
 microcontroller.
 
 | | |
@@ -15,15 +15,16 @@ microcontroller.
 | **Language** | C99, usable from C++ |
 | **Licence** | MIT for the code; the voice data has [its own terms](#training-data-and-licences) |
 
-Holly is a *formant* synthesiser: she calculates speech from a model of the
-throat and mouth instead of playing back recordings. She is clear, but she
+Holly is a *formant* synthesiser: it calculates speech from a model of the
+throat and mouth instead of playing back recordings. It is clear, but it
 sounds like a computer. If you need a voice that could pass for a person,
 use a neural system thousands of times larger.
 
 ## Hear it
 
-**[Listen to 100 examples](https://crowdwave.github.io/holly/)**, from weather
-forecasts to tongue twisters. All were made by the current version.
+**[Listen to 100 examples](https://crowdwave.github.io/holly/)**, all made by the
+current version. The lines are new, in tribute to *Red Dwarf*; this project is
+not connected with the programme.
 
 ## Get started
 
@@ -93,11 +94,11 @@ holly --phonemes "HH AX0 L OW1 ." --wav hello.wav              # speak phonemes
 | `--dump` | Print the phonemes |
 | `--help`, `--version` | Show a summary, or the version |
 
-Holly writes files; she does not play them. To speak aloud, follow the
+Holly writes files; it does not play them. To speak aloud, follow the
 command with `afplay hello.wav` on a Mac or `aplay hello.wav` on most Linux
 systems.
 
-### What she can read
+### What Holly can read
 
 - Words, using British pronunciations. Common words with unusual spellings
   are listed; the rest are worked out from their letters.
@@ -115,7 +116,7 @@ marks as `'` and `"`, not the curly kind.
 
 - About one word in 67 of ordinary text is mispronounced. Names and rare
   words are wrong more often.
-- She does not understand what she reads, so the delivery is even, whatever
+- Holly does not understand what it reads, so the delivery is even, whatever
   the subject.
 - There is one voice, in one language.
 
@@ -129,7 +130,7 @@ where they go:
 ```c
 #include "holly.h"
 
-static holly_t voice;       /* all the memory she uses: about 8 KB */
+static holly_t voice;       /* all the memory it uses: about 8 KB */
 
 static void on_pcm(void *user, const int16_t *samples, unsigned count)
 {
@@ -158,7 +159,7 @@ independent, so several can be used at once.
 ### What the hardware needs
 
 - A 32-bit or larger processor with IEEE 754 floating point. The code checks
-  this when it compiles. Without floating-point hardware she may be too slow
+  this when it compiles. Without floating-point hardware it may be too slow
   for live speech; this has not been measured.
 - About 60 KB of ROM and 8 KB of RAM, plus about 2.3 KB of stack (measured in
   an emulator).
@@ -182,7 +183,7 @@ text -> words -> phonemes -> timing and pitch -> movements -> sound
 5. **Sound.** A model of the vocal cords and a noise source are passed through
    filters set to those resonances (`src/synth.c`).
 
-## How she was trained
+## How Holly was trained
 
 There is no neural network. The tables were made beforehand, in four jobs:
 
