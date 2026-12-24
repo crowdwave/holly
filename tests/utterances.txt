@@ -1,0 +1,37 @@
+# everyday connected speech
+Hello. My name is Ada.
+Good morning. How are you today?
+The quick brown fox jumps over the lazy dog.
+I would like a cup of tea, please.
+We are going to the station tomorrow.
+This is a small speech synthesizer running on a computer.
+The weather is lovely, but the wind is getting stronger.
+You can hear every word clearly if the voice is well designed.
+# consonant contrasts
+She sells seashells by the seashore.
+Peter picked a packet of paper.
+Five very fine feathers fell to the floor.
+Pat bought a big bag.
+The goat wore a coat.
+The thin thing moved through the thick fog.
+I saw a ship beside the sip of water.
+# vowels, diphthongs, coarticulation
+He said see, say, sigh, so, and sue.
+The car key is inside the blue toy box.
+My boy found a brown cow.
+We heard a clear voice near the door.
+She put the book beside the boot.
+# stress and prosody
+This is a statement.
+Is this a question?
+What a wonderful idea!
+I did not say she stole the money.
+I DID not say she stole the money.
+One, two, three, twelve, twenty, thirty.
+The teacher photographed a photographer.
+# pronunciation exceptions and unseen words
+One person said there was enough time.
+They thought the thorough discussion was useful.
+I read a book yesterday, and I will read another tomorrow.
+The wind is strong, but please wind the clock.
+The laboratory built a hypothetical transducer.

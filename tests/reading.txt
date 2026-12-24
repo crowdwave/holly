@@ -1,0 +1,35 @@
+# How written forms are read: each line is "written | as if spelt out", and
+# both sides must give the same phonemes (tests/test_cli.sh).  The check
+# does not depend on the pronunciation tables.
+It cost 105 pounds. | It cost one hundred and five pounds.
+There were 2,009 of them. | There were two thousand and nine of them.
+About 1,250,000 people. | About one million two hundred and fifty thousand people.
+In 1982 it rained. | In nineteen eighty two it rained.
+In 1905 it rained. | In nineteen oh five it rained.
+In 2005 it rained. | In two thousand and five it rained.
+In 2019 it rained. | In twenty nineteen it rained.
+In 1900 it rained. | In nineteen hundred it rained.
+It is 3.14 metres. | It is three point one four metres.
+She came 1st and he came 22nd. | She came first and he came twenty second.
+The 3rd, the 4th, the 12th, the 20th and the 40th. | The third, the fourth, the twelfth, the twentieth and the fortieth.
+It was £5.50 then. | It was five pounds fifty then.
+It was £1 then. | It was one pound then.
+It was £0.75 then. | It was seventy five pence then.
+It was $20 then. | It was twenty dollars then.
+It was 50p then. | It was fifty pence then.
+About 25% of them. | About twenty five per cent of them.
+Meet at 9:30 today. | Meet at nine thirty today.
+Meet at 7:00 today. | Meet at seven o'clock today.
+Meet at 14:05 today. | Meet at fourteen oh five today.
+On 5 November we met. | On the fifth of November we met.
+On November 5 we met. | On November the fifth we met.
+Call 02079460123 now. | Call oh two oh seven nine four six oh one two three now.
+Mr Smith and Mrs Jones saw Dr Brown. | Mister Smith and missis Jones saw doctor Brown.
+Mr. Smith is here. | Mister Smith is here.
+He lives in St Albans. | He lives in saint Albans.
+He lives on Baker St. | He lives on Baker street.
+He lives on Mill Rd near Park Ave today. | He lives on Mill road near Park avenue today.
+Try No. 7 first. | Try number seven first.
+Cats vs dogs etc. | Cats versus dogs etcetera.
+Fish & chips. | Fish and chips.
+Two + two = four. | Two plus two equals four.
