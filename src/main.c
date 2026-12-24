@@ -22,7 +22,7 @@
 #include "text.h"
 #include "phonemes.h"
 
-#define HOLLY_VERSION "1.0.0"
+#define HOLLY_VERSION "1.0.1"
 #define DEFAULT_RATE 24000u     /* the rate the voice was fitted at */
 #ifdef _WIN32
 #define NULL_DEVICE "NUL"

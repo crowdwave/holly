@@ -5,13 +5,15 @@
 # for this run only.
 set -e
 cd "$(dirname "$0")/.."
+if [ -n "$(git status --porcelain)" ]; then echo "commit or stash first: a release is built from a commit"; exit 1; fi
+sh tools/gate.sh full
 ZIG=${ZIG:-uvx --from ziglang==0.17.1 python-zig}
 VERSION=$(sed -n 's/^#define HOLLY_VERSION "\(.*\)"/\1/p' src/main.c)
 OUT=dist/$VERSION
 if [ -e "$OUT" ]; then echo "$OUT exists: move it away first"; exit 1; fi
 mkdir -p "$OUT"
 SOURCES=$(ls src/*.c)
-FLAGS="-std=c99 -O2 -Wall -Wextra -Werror -ffp-contract=off -fno-fast-math -s"
+FLAGS="-std=c99 -Os -Wall -Wextra -Werror -ffp-contract=off -fno-fast-math -ffunction-sections -fdata-sections -s -Wl,--gc-sections"
 
 pack() {        # pack PLATFORM PROGRAM: the program with its licences and instructions
     dir=$OUT/holly-$VERSION-$1
@@ -38,18 +40,38 @@ build() {       # build PLATFORM ZIG_TARGET PROGRAM
     pack "$1"
 }
 
-build linux-x86_64 x86_64-linux-musl holly
-build linux-arm64 aarch64-linux-musl holly
-build linux-armv7 arm-linux-musleabihf holly
-build linux-riscv64 riscv64-linux-musl holly
-build windows-x86_64 x86_64-windows-gnu holly.exe
-build windows-arm64 aarch64-windows-gnu holly.exe
+# every platform at once; a failure in one stops the release
+building=
+while read -r platform target program; do
+    build "$platform" "$target" "$program" &
+    building="$building $!"
+done <<'PLATFORMS'
+linux-x86_64 x86_64-linux-musl holly
+linux-arm64 aarch64-linux-musl holly
+linux-armv7 arm-linux-musleabihf holly
+linux-riscv64 riscv64-linux-musl holly
+windows-x86_64 x86_64-windows-gnu holly.exe
+windows-arm64 aarch64-windows-gnu holly.exe
+PLATFORMS
+for one in $building; do wait "$one"; done
 if [ "$(uname)" = Darwin ]; then
     mkdir -p "$OUT/holly-$VERSION-macos-universal"
     # shellcheck disable=SC2086
-    cc -arch arm64 -arch x86_64 -mmacosx-version-min=11.0 -std=c99 -O2 -Wall -Wextra -Werror -ffp-contract=off $SOURCES \
+    cc -arch arm64 -arch x86_64 -mmacosx-version-min=11.0 -std=c99 -Os -Wall -Wextra -Werror -ffp-contract=off -Wl,-dead_strip,-x $SOURCES \
         -o "$OUT/holly-$VERSION-macos-universal/holly"
+    strip "$OUT/holly-$VERSION-macos-universal/holly"
+    sh tests/test_golden.sh "$OUT/holly-$VERSION-macos-universal/holly" build/release
     pack macos-universal
 fi
 (cd "$OUT" && shasum -a 256 ./*.tar.gz ./*.zip | sed 's# \./# #' > SHA256SUMS)
 cat "$OUT/SHA256SUMS"
+python3 - "$OUT" "$VERSION" <<'PY'
+import glob, os, sys
+out, version = sys.argv[1:]
+print("\n| Platform | Program | Download |\n|---|---:|---:|")
+for program in sorted(glob.glob(os.path.join(out, "*", "holly*"))):
+    folder = os.path.dirname(program)
+    download = next(p for p in (folder + ".tar.gz", folder + ".zip") if os.path.exists(p))
+    name = os.path.basename(folder)[len(f"holly-{version}-"):]
+    print(f"| {name} | {os.path.getsize(program) / 1000:.1f} KB | {os.path.getsize(download) / 1000:.1f} KB |")
+PY
