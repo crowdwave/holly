@@ -40,13 +40,13 @@ Download the program for your computer from the
 
 | Computer | File ending | Program size | Download size |
 |---|---|---:|---:|
-| Mac, Apple silicon or Intel (macOS 11 or later) | `macos-universal.tar.gz` | 216.4 KB | 150.3 KB |
+| Mac, Apple silicon or Intel (macOS 11 or later) | `macos-universal.tar.gz` | 216.4 KB | 150.4 KB |
 | Windows, most PCs | `windows-x86_64.zip` | 137.7 KB | 112.8 KB |
 | Windows on ARM | `windows-arm64.zip` | 89.1 KB | 88.0 KB |
 | Linux, most PCs | `linux-x86_64.tar.gz` | 123.5 KB | 106.1 KB |
 | Linux, 64-bit ARM (Raspberry Pi with a 64-bit system) | `linux-arm64.tar.gz` | 129.4 KB | 111.5 KB |
-| Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 117.4 KB | 103.3 KB |
-| Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 121.1 KB | 110.5 KB |
+| Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 117.4 KB | 103.4 KB |
+| Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 121.1 KB | 110.6 KB |
 
 Sizes are for version 1.0.1, with 1 KB as 1,000 bytes. Each program holds the
 whole voice. The engine itself is 58.6 KB when compiled for a small ARM
