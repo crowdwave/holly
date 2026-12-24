@@ -22,7 +22,7 @@ use a neural system thousands of times larger.
 ## Hear it
 
 These were made by the program in this repository, unedited. Select a link
-to play or download the file.
+to download the file.
 
 | Sample | What it says |
 |---|---|
@@ -50,6 +50,9 @@ Download the program for your computer from the
 
 The Mac and Linux programs have been checked to produce identical speech. The
 Windows ones have been built but not yet tested on Windows.
+
+The program is one file and needs nothing else: the voice is inside it. The
+other files in the download are instructions and licences.
 
 Unpack it, open a terminal in its folder and run:
 
