@@ -56,7 +56,7 @@ typedef struct {
 #ifndef HOLLY_EMBEDDED
     int      opt_flutter, opt_breath;   /* ablation switches, default on */
     /* voice parameter overrides for offline fitting */
-    float    v_oq, v_rq, v_tilt, v_breath_db, v_bw_scale, v_shelf;
+    float    v_oq, v_rq, v_tilt, v_breath_db, v_shelf;
 #endif
 } synth_t;
 

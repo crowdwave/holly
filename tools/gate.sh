@@ -1,6 +1,6 @@
 #!/bin/sh
 # Every check there is, the independent ones at once, each with its own log in build/gate/.
-#   sh tools/gate.sh          scoped to what differs from origin/main: documents and samples alone need few checks
+#   sh tools/gate.sh          scoped to what differs from origin/main: documents alone need few checks
 #   sh tools/gate.sh full     everything (make check)
 # A check whose tool is missing fails: a check that did not run must not read as one that passed.
 set -e
@@ -9,7 +9,7 @@ scope=${1:-full}
 if [ $# -eq 0 ] && changed=$(git diff --name-only origin/main...HEAD 2>/dev/null) && [ -n "$changed" ]; then
     scope=docs
     for path in $changed; do
-        case $path in *.md | samples/* | licenses/* | LICENSE) ;; *) scope=full ;; esac
+        case $path in *.md | licenses/* | LICENSE) ;; *) scope=full ;; esac
     done
 fi
 case $scope in

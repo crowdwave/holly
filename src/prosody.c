@@ -25,9 +25,9 @@
 #ifndef MV_SHARPEN
 #define MV_SHARPEN 0.5f             /* bandwidth scale */
 #endif
-#define MV_B1_FLOOR 50.0f           /* Hz: about the narrowest a spoken vowel shows */
-#define MV_B2_FLOOR 60.0f
-#define MV_B3_FLOOR 90.0f
+#define MV_B1_FLOOR 62.5f           /* Hz: about the narrowest a spoken vowel shows */
+#define MV_B2_FLOOR 75.0f
+#define MV_B3_FLOOR 112.5f
 #define MV_VOICED_FROM 0.10f        /* av at which a frame begins to count as voiced ... */
 #define MV_VOICED_BY 0.20f          /* ... and by which it wholly does */
 #define MV_VOICED_FRICATION 0.3f    /* share of the frication kept there */
@@ -863,8 +863,8 @@ void plan_frame(plan_t *pl, unsigned k, frame_t *f)
         f->bf = v[8];
         f->fnz = v[9];
         f->tilt = v[10];
-        f->av = v[11];
-        f->ah = v[12];
+        f->av = v[11] < 1.0f ? v[11] : 1.0f;    /* softplus has no top, and full scale is the synthesiser's */
+        f->ah = v[12] < 1.0f ? v[12] : 1.0f;
         {
             /* frication gives way to voicing over a range of av, not at one value: a hard switch made a 10 dB
              * step whenever av crossed it, and av hovers there in voiced fricatives */

@@ -10,4 +10,9 @@ for rate in 16000 24000; do
 done > "$2/golden.txt"
 if [ "$3" = --record ]; then cp "$2/golden.txt" tests/golden.txt; fi
 cmp "$2/golden.txt" tests/golden.txt || { echo "test_golden: the speech has changed"; exit 1; }
+# the page of examples speaks with this voice and no other
+if [ "$3" != --record ] && ! grep -q "voice $(awk '$1 == 24000 { print $2 }' tests/golden.txt) " docs/index.html; then
+    echo "test_golden: docs/ was made with another voice: make examples"
+    exit 1
+fi
 echo "test_golden: ok"

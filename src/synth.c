@@ -31,14 +31,11 @@
 #define VOICE_BNP      100.0f
 #define VOICE_BNZ      100.0f
 #define VOICE_OQ         0.62f  /* open quotient of the glottal cycle */
-/* VOICE_RQ, VOICE_BREATH_DB and VOICE_BW_SCALE were set by a search against
- * one American speaker, before the engine was British.  A search against the British recordings
- * moved them only by amounts within its own noise and
- * was not adopted, so these stand. */
-#define VOICE_RQ         0.10f  /* return phase after closure, fraction of cycle */
+/* VOICE_RQ and VOICE_BREATH_DB were fitted to the recordings together with the movement tables.
+ * VOICE_RQ stands at the sharpest closure the fit was allowed. */
+#define VOICE_RQ         0.02f  /* return phase after closure, fraction of cycle */
 #define VOICE_FLUTTER    0.012f /* peak F0 flutter, fraction (Klatt 1990 FL ~ 15) */
-#define VOICE_BREATH_DB -20.0f  /* aspiration added during voicing, re AV */
-#define VOICE_BW_SCALE   1.25f  /* bandwidth scale on B1-B3 */
+#define VOICE_BREATH_DB -23.42f /* aspiration added during voicing, re AV */
 #define VOICE_GAIN       0.40f  /* pulse->cascade scaling so a stressed vowel peaks near -4 dBFS before the output shelf */
 #define NOISE_GAIN       0.70f  /* frication/aspiration scaling relative to voicing */
 #define DC_BLOCK_COEF    0.995f /* ~13 Hz corner at 16 kHz */
@@ -57,14 +54,12 @@
 #define P_RQ(s)     VOICE_RQ
 #define P_TILT(s)   1.0f
 #define P_BREATH(s) VOICE_BREATH_DB
-#define P_BW(s)     VOICE_BW_SCALE
 #define P_SHELF(s)  VOICE_SHELF_CUT
 #else
 #define P_OQ(s)     ((s)->v_oq)
 #define P_RQ(s)     ((s)->v_rq)
 #define P_TILT(s)   ((s)->v_tilt)
 #define P_BREATH(s) ((s)->v_breath_db)
-#define P_BW(s)     ((s)->v_bw_scale)
 #define P_SHELF(s)  ((s)->v_shelf)
 #endif
 
@@ -133,7 +128,6 @@ void synth_init(synth_t *s, unsigned fs)
     s->v_rq = VOICE_RQ;
     s->v_tilt = 1.0f;
     s->v_breath_db = VOICE_BREATH_DB;
-    s->v_bw_scale = VOICE_BW_SCALE;
     s->v_shelf = VOICE_SHELF_CUT;
 #endif
     synth_reset(s);
@@ -145,7 +139,7 @@ void synth_reset(synth_t *s)
     float inv_fs = s->inv_fs;
 #ifndef HOLLY_EMBEDDED
     int o_fl = s->opt_flutter, o_br = s->opt_breath;
-    float v_oq = s->v_oq, v_rq = s->v_rq, v_tilt = s->v_tilt, v_bdb = s->v_breath_db, v_bw = s->v_bw_scale, v_shelf = s->v_shelf;
+    float v_oq = s->v_oq, v_rq = s->v_rq, v_tilt = s->v_tilt, v_bdb = s->v_breath_db, v_shelf = s->v_shelf;
 #endif
     /* zero everything, then restore the configuration */
     unsigned char *p = (unsigned char *)s;
@@ -158,7 +152,7 @@ void synth_reset(synth_t *s)
 #ifndef HOLLY_EMBEDDED
     s->opt_flutter = o_fl;
     s->opt_breath = o_br;
-    s->v_oq = v_oq; s->v_rq = v_rq; s->v_tilt = v_tilt; s->v_breath_db = v_bdb; s->v_bw_scale = v_bw; s->v_shelf = v_shelf;
+    s->v_oq = v_oq; s->v_rq = v_rq; s->v_tilt = v_tilt; s->v_breath_db = v_bdb; s->v_shelf = v_shelf;
 #endif
     s->shelf_c = 1.0f - dsp_expneg(2.0f * 3.14159265f * SHELF_HZ * inv_fs);
     s->rng = 0x2545F491u;  /* fixed seed: output is deterministic */
@@ -210,9 +204,9 @@ void synth_render_frame(synth_t *s, const frame_t *f, int16_t *out)
             if (tt > 1.0f)
                 tt = 1.0f;
             /* B1 is not widened while the glottis is open: the movement tables were fitted without it */
-            reson_set(&s->r1, lerp(p->f1, f->f1, tt), lerp(p->b1, f->b1, tt) * P_BW(s), s->inv_fs);
-            reson_set(&s->r2, lerp(p->f2, f->f2, tt), lerp(p->b2, f->b2, tt) * P_BW(s), s->inv_fs);
-            reson_set(&s->r3, lerp(p->f3, f->f3, tt), lerp(p->b3, f->b3, tt) * P_BW(s), s->inv_fs);
+            reson_set(&s->r1, lerp(p->f1, f->f1, tt), lerp(p->b1, f->b1, tt), s->inv_fs);
+            reson_set(&s->r2, lerp(p->f2, f->f2, tt), lerp(p->b2, f->b2, tt), s->inv_fs);
+            reson_set(&s->r3, lerp(p->f3, f->f3, tt), lerp(p->b3, f->b3, tt), s->inv_fs);
             reson_set(&s->r4, lerp(p->f4, f->f4, tt), VOICE_B4, s->inv_fs);
             antireson_set(&s->rnz, lerp(p->fnz, f->fnz, tt), VOICE_BNZ, s->inv_fs);
             if (f->af > 0.0f || p->af > 0.0f)

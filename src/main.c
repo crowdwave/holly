@@ -22,7 +22,7 @@
 #include "text.h"
 #include "phonemes.h"
 
-#define HOLLY_VERSION "1.0.1"
+#define HOLLY_VERSION "1.1.0"
 #define DEFAULT_RATE 24000u     /* the rate the voice was fitted at */
 #ifdef _WIN32
 #define NULL_DEVICE "NUL"
@@ -222,7 +222,7 @@ static FILE *open_output(const char *path)
     return fp;
 }
 
-/* --voice oq=0.62,rq=0.04,tilt=1.0,breath=-28,bw=1.0
+/* --voice oq=0.62,rq=0.04,tilt=1.0,breath=-28
  * Each key with the range the renderer's arithmetic stays finite and
  * meaningful in: it divides by oq and rq, and oq + rq must leave part of the
  * cycle closed. */
@@ -233,7 +233,6 @@ static int set_voice(synth_t *synth, const char *v)
         { "rq", &synth->v_rq, 0.01f, 0.2f },          /* return phase, fraction of the cycle */
         { "tilt", &synth->v_tilt, 0.1f, 10.0f },      /* multiplier on the tilt cutoff */
         { "breath", &synth->v_breath_db, -80.0f, 0.0f }, /* dB re voicing */
-        { "bw", &synth->v_bw_scale, 0.25f, 4.0f },    /* multiplier on B1..B3 */
         { "shelf", &synth->v_shelf, 0.0f, 1.0f },     /* fraction of the low band removed */
     };
     while (*v) {
@@ -265,7 +264,7 @@ static void usage(FILE *to)
     fputs("usage: holly (--text TEXT | --phonemes PHONES | --stdin) --wav FILE\n"
           "       [--rate HZ (default 24000)] [--speed PCT] [--pitch PCT] [--raw] [--dump]\n"
           "       ablations: [--no-flutter] [--no-breath]\n"
-          "       [--voice oq=,rq=,tilt=,breath=,bw=,shelf=]\n"
+          "       [--voice oq=,rq=,tilt=,breath=,shelf=]\n"
           "       holly --help | --version\n", to);
 }
 

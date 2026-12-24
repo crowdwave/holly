@@ -87,9 +87,12 @@ test: $(BUILD)/holly
 	sh tests/test_cli.sh $(BUILD)/holly $(BUILD)/cli_test
 	sh tests/test_golden.sh $(BUILD)/holly $(BUILD)/cli_test
 
-# After a deliberate change to the voice.
+# After a deliberate change to the voice: record the new speech, and make the page of examples again.
 golden: $(BUILD)/holly
 	sh tests/test_golden.sh $(BUILD)/holly $(BUILD)/cli_test --record
+
+examples: golden
+	python3 tools/examples.py $(BUILD)/holly
 
 # ---- code quality gates (BUILD.md) --------------------------------------------
 # cppcheck: defects, not style.  A finding is fixed, or suppressed at its line under a comment giving the reason.
@@ -147,4 +150,4 @@ hooks:
 clean:
 	rm -rf build
 
-.PHONY: all golden arm arm-profile qemu-check test lint scripts secrets sanitize standards analyze check hooks clean
+.PHONY: all golden examples arm arm-profile qemu-check test lint scripts secrets sanitize standards analyze check hooks clean

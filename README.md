@@ -1,14 +1,15 @@
 # Holly
 
-**A British English voice in under 60 KB.** Holly turns ordinary text into
-speech. She is written in plain C99 and needs no operating system, libraries,
-memory allocation, internet connection or neural network. She runs on a
-desktop computer or inside a microcontroller.
+**British English text-to-speech (TTS) in about 150 KB.** Holly turns ordinary
+text into speech with one small program and no other files. She is written in
+plain C99 and needs no operating system, libraries, memory allocation, internet
+connection or neural network. She runs on a desktop computer or inside a
+microcontroller.
 
 | | |
 |---|---|
 | **Voice** | Southern English, male |
-| **Size** | 58.6 KB of ROM and 8.0 KB of RAM on an ARM Cortex-M4F |
+| **Size** | [About 150 KB](#get-started) for a complete program, voice included |
 | **Speed** | About 300 times faster than real time on one core of a 2020 desktop PC (Intel i9-10900KF) |
 | **Output** | 16-bit mono, 8,000 to 48,000 samples a second |
 | **Language** | C99, usable from C++ |
@@ -21,17 +22,8 @@ use a neural system thousands of times larger.
 
 ## Hear it
 
-These were made by the program in this repository, unedited. Select a link
-to download the file.
-
-| Sample | What it says |
-|---|---|
-| [Introduction](https://github.com/crowdwave/holly/raw/main/samples/introduction.wav) | "Hello. My name is Holly. I am a small computer voice, and I fit in less than sixty kilobytes." |
-| [Weather](https://github.com/crowdwave/holly/raw/main/samples/weather.wav) | A short forecast |
-| [Numbers](https://github.com/crowdwave/holly/raw/main/samples/numbers.wav) | Dates, times and money |
-| [Questions](https://github.com/crowdwave/holly/raw/main/samples/questions.wav) | Questions and answers |
-
-The text of each is beside it in [`samples/`](samples).
+**[Listen to 100 examples](https://crowdwave.github.io/holly/)**, from weather
+forecasts to tongue twisters. All were made by the current version.
 
 ## Get started
 
@@ -48,12 +40,9 @@ Download the program for your computer from the
 | Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 117.4 KB | 103.4 KB |
 | Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 121.1 KB | 110.6 KB |
 
-Sizes are for version 1.0.1, with 1 KB as 1,000 bytes. Each program holds the
-whole voice. The engine itself is 58.6 KB when compiled for a small ARM
-microcontroller. Computer programs are larger: their machine code is less
-compact, and they also hold the command-line options, WAV writing and, on Linux
-and Windows, C library code. (The source code, as text, is about 340 KB.)
-The Mac file holds two programs, one for each kind of Mac.
+Sizes are for version 1.1.0, with 1 KB as 1,000 bytes. The Mac download holds
+two programs in one file, for Apple silicon and for Intel, so it works on
+either.
 
 The Mac and Linux programs have been checked to produce identical speech. The
 Windows ones have been built but not yet tested on Windows.
@@ -203,7 +192,7 @@ There is no neural network. The tables were made beforehand, in four jobs:
    the recordings.
 3. **Pitch:** a small tree learned how pitch rises and falls, from 78,997 vowels.
 4. **Voice:** a copy of the synthesiser spoke the same words as the recordings.
-   Its 68,040 settings were nudged 6,000 times to bring its sound closer to
+   Its 68,042 settings were nudged 6,000 times to bring its sound closer to
    theirs, ignoring differences too quiet to hear.
 
 The final version was then chosen by ear and packed to half its size without
@@ -230,7 +219,6 @@ of them, and no recordings are included here.
 | [Britfone](https://github.com/JoseLlarena/Britfone), Jose Llarena | British pronunciations | MIT |
 | [CMUdict](https://github.com/cmusphinx/cmudict), Carnegie Mellon University | Extra words, converted to British | BSD-style |
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords), Hermit Dave | How common each word is | CC BY-SA 4.0 |
-| [LibriSpeech](https://www.openslr.org/12/), one American speaker | Three general voice settings from an earlier version | CC BY 4.0 |
 
 **What this means for you.** The code is under the [MIT licence](LICENSE):
 use it for anything, and keep the copyright notice. The voice and
@@ -247,7 +235,7 @@ settled, so take advice if it matters to your product.
 |---|---|
 | `include/`, `src/` | The engine and the command-line program |
 | `examples/` | A small program that uses it |
-| `samples/` | Speech made by Holly |
+| `docs/` | The [page of examples](https://crowdwave.github.io/holly/) |
 | `tests/`, `tools/` | Tests, and the scripts for sizes and releases |
 | [BUILD.md](BUILD.md) | Building, testing and releasing |
 | [TRAINING.md](TRAINING.md) | How the voice was made |

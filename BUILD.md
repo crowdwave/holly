@@ -106,7 +106,10 @@ make check                  # everything below, in about 20 seconds
 `make check` runs them all at once, with a log for each in `build/gate/`. A
 check whose tool is missing counts as a failure.
 
-If you mean to change how Holly sounds, `make golden` records the new speech.
+If you mean to change how Holly sounds, `make examples` records the new speech
+and makes the [page of examples](https://crowdwave.github.io/holly/) again from
+`docs/examples.tsv`. It needs `lame`. The tests fail if that page was made with
+any other voice.
 
 To run the checks automatically in your clone:
 
@@ -116,7 +119,7 @@ make hooks
 
 Each commit then has the quick ones, and is refused if it adds a file over
 1 MB, a password, or a path from your own computer. Each push has all of them,
-unless it changes only documents or samples.
+unless it changes only documents.
 
 Warnings are errors, and the full list is at the top of the `Makefile`.
 

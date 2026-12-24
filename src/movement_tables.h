@@ -31,6 +31,6 @@ extern const float mv_onset_step, mv_offset_step;
 extern const int16_t mv_base_middle[MV_TABLE_CONTROLS];
 extern const uint8_t mv_first_mean[MV_TABLES][MV_TABLE_CONTROLS];
 extern const uint16_t mv_start[PH_TABLED];
-extern const uint8_t mv_bits[34266];
+extern const uint8_t mv_bits[33926];
 
 #endif

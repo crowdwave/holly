@@ -17,7 +17,7 @@ There were four separate jobs:
 Contents: [the data](#the-data) ·
 [finding each sound](#finding-each-sound-in-the-recordings) · the four jobs ·
 [choices made by ear](#choices-made-by-ear) ·
-[what was not learned](#what-was-not-learned-from-the-british-recordings) ·
+[what was not learned](#what-was-not-learned-from-recordings) ·
 [packing](#packing-the-tables) · [what did not work](#what-did-not-work) ·
 [known weaknesses](#known-weaknesses) · [repeating it](#repeating-it)
 
@@ -176,6 +176,10 @@ inside sensible limits by a smooth curve (a sigmoid for the first 11, a
 softplus for the three loudnesses) and averaged over 35 ms, or 15 ms for
 loudness, so that nothing jumps. That makes 68,040 numbers.
 
+Two more settings hold for every sound, and are learned with the rest: how
+sharply the vocal cords close, and how much breath runs under the voice. They
+are `VOICE_RQ` and `VOICE_BREATH_DB` in `src/synth.c`.
+
 ### How the numbers were found
 
 The synthesiser was rewritten in PyTorch so that it could be *differentiated*:
@@ -199,7 +203,7 @@ tables. Each step:
 | Sample rate | 24,000 Hz; settings read every 5 ms |
 | Loudness | Each recording scaled to an RMS of 0.08 over its voiced parts |
 | Random seed | 1 |
-| Time | About 13 minutes on an NVIDIA GTX 1660, or 4 on an RTX 4060 |
+| Time | About 5 to 15 minutes on one home graphics card (NVIDIA RTX 4060 or GTX 1660) |
 
 ### Measuring the difference
 
@@ -228,8 +232,9 @@ the loudest part of each frame** of the recording.
 
 ### Result
 
-On the 82 recordings kept back, the final distance was **1.3063**. Repeating
-the whole fit on a different graphics card gave 1.3056. The number is only
+On the 82 recordings kept back, the final distance was **1.2855**. (Repeating an
+earlier version's fit on a different graphics card changed its figure by
+0.0007.) The number is only
 useful for comparing one fit with another on this same measure. The C engine
 reads the finished tables exactly as the fit did: the largest difference found
 was 0.00002 of a setting's range.
@@ -241,23 +246,15 @@ was chosen by one person listening to the same paragraphs from each version.
 These were set by listening, not learned:
 
 - the first three resonances are made **half as wide** as fitted, but no
-  narrower than 50, 60 and 90 Hz, because averaging many people had blurred
+  narrower than 63, 75 and 113 Hz, because averaging many people had blurred
   them;
 - hiss is cut to 30 % in voiced sounds, removed from sounds that should have
   none, and pauses are fully silent.
 
 No formal listening test with a panel has been held.
 
-## What was not learned from the British recordings
+## What was not learned from recordings
 
-- **Three voice settings** in `src/synth.c` came from an earlier American
-  version of the engine: how sharply the vocal cords close (`VOICE_RQ`), a
-  little constant breath (`VOICE_BREATH_DB`) and an overall widening of the
-  resonances (`VOICE_BW_SCALE`). They came from a search using speaker 422 of
-  [LibriSpeech](https://www.openslr.org/12/) (Panayotov and others 2015,
-  CC BY 4.0), and the last two were then set by hand below the values it
-  preferred. A later search against the British recordings gave no meaningful
-  improvement, so they stayed.
 - **Fixed parts of the synthesiser**, such as the fifth and sixth resonances,
   were set by hand from published work.
 - **Lengths of bursts and breath in stops** follow Lisker and Abramson (1964).
@@ -275,8 +272,8 @@ the rest to steps of 1/256. Everything after that is lossless:
   an empty row like that takes one bit;
 - the pronunciation trees and exceptions use Huffman and Rice codes.
 
-This took the engine from 111.0 KB to 58.6 KB without changing one sample of
-speech.
+On the first version this halved the size of the engine, from 111.0 KB to
+58.6 KB, without changing one sample of speech.
 
 ## What did not work
 
@@ -293,6 +290,8 @@ speech.
 
 ## Known weaknesses
 
+- The closing of the vocal cords ended at the sharpest value the fit was
+  allowed, so the best value may lie beyond it.
 - The tune is flatter than a person's, for the reason given in
   [Pitch](#3-pitch).
 - Pairs of sounds that never occurred in the recordings use the phoneme's
@@ -323,6 +322,5 @@ but should land very close, as the second fit above did.
 - Klatt (1979), duration rules; Klatt (1980), JASA 67(3); Klatt and Klatt
   (1990), JASA 87(2)
 - Lisker and Abramson (1964), voice-onset times
-- Panayotov, Chen, Povey and Khudanpur (2015), "Librispeech", ICASSP
 - Rabiner (1989), Proc. IEEE 77(2): hidden Markov models
 - van Santen (1994), Computer Speech and Language 8
