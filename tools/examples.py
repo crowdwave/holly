@@ -50,8 +50,6 @@ audio {{ flex: 0 1 17rem; height: 2.25rem; }}
 <p>British English text-to-speech in about 150 KB, with no neural network and nothing to install.</p>
 <p class="quiet">{count} examples, all made by <a href="https://github.com/crowdwave/holly">the current version</a>.
 Press play, or select a sentence to open its recording.</p>
-<p class="quiet">The lines are new, written in affectionate tribute to <cite>Red Dwarf</cite>. This is a fan's nod, not connected
-with or approved by the makers of the programme, and the voice is not based on any of its actors.</p>
 """
 
 
