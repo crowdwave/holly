@@ -41,7 +41,7 @@ Download the program for your computer from the
 | Linux, 32-bit ARMv7 (Raspberry Pi 2 or later with a 32-bit system) | `linux-armv7.tar.gz` | 117.0 KB | 102.2 KB |
 | Linux, 64-bit RISC-V | `linux-riscv64.tar.gz` | 120.7 KB | 109.5 KB |
 
-Sizes are for version 1.1.0, with 1 KB as 1,000 bytes. The Mac download holds
+Sizes are for version 1.1.1, with 1 KB as 1,000 bytes. The Mac download holds
 two programs in one file, for Apple silicon and for Intel, so it works on
 either.
 
@@ -114,7 +114,7 @@ marks as `'` and `"`, not the curly kind.
 
 ### What to expect
 
-- About one word in 67 of ordinary text is mispronounced. Names and rare
+- About one word in 170 of ordinary text is mispronounced. Names and rare
   words are wrong more often.
 - Holly does not understand what it reads, so the delivery is even, whatever
   the subject.
@@ -161,7 +161,7 @@ independent, so several can be used at once.
 - A 32-bit or larger processor with IEEE 754 floating point. The code checks
   this when it compiles. Without floating-point hardware it may be too slow
   for live speech; this has not been measured.
-- About 60 KB of ROM and 8 KB of RAM, plus about 2.3 KB of stack (measured in
+- About 62 KB of ROM and 8 KB of RAM, plus about 2.3 KB of stack (measured in
   an emulator).
 
 ## How it works
@@ -172,7 +172,7 @@ text -> words -> phonemes -> timing and pitch -> movements -> sound
 
 1. **Words.** Numbers, dates and abbreviations are written out (`src/text.c`).
 2. **Phonemes.** Each letter has a small decision tree that chooses its sound
-   from the letters around it. A packed list corrects 1,179 words the trees
+   from the letters around it. A packed list corrects 2,350 words the trees
    get wrong.
 3. **Timing and pitch.** Each sound gets a length and each vowel a pitch,
    from rules fitted to recordings (`src/prosody.c`).
@@ -241,6 +241,3 @@ settled, so take advice if it matters to your product.
 | [BUILD.md](BUILD.md) | Building, testing and releasing |
 | [TRAINING.md](TRAINING.md) | How the voice was made |
 | [CREDITS.md](CREDITS.md), `licenses/` | Data sources, papers and licences |
-
-Bug reports are welcome, especially mispronounced words: please give the
-word and how it should sound.

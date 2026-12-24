@@ -42,8 +42,8 @@
 #define G2P_HASH_SEED    5u
 #define G2P_HASH_BITS    24u
 #define G2P_INDEX_BITS   4u
-#define G2P_RICE_BITS    13u
-#define G2P_TREES        33691u
+#define G2P_RICE_BITS    12u
+#define G2P_TREES        65305u
 #define G2P_CODE_NONE    0u    /* the chunk with no phoneme */
 
 #define G2P_PH(b)      ((b) & 63u)

@@ -8,7 +8,6 @@ that spoke it, from tests/golden.txt, and tests/test_golden.sh refuses a page ma
 
 import html
 import pathlib
-import re
 import subprocess
 import sys
 import tempfile
@@ -18,19 +17,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 RATE = 24000
 KILOBITS = 96  # a second of mono speech: more than the ear can tell from the original at this rate
-# Words the engine gets wrong, spelt so that it says them right.  The page says that this was done.
-RESPELT = {
-    "airlock": "air lock",
-    "Arnold": "Arnald",
-    "bagel": "baygel",
-    "hologram": "hollow gram",
-    "kebab": "ki bab",
-    "Kochanski": "cuh chanskee",
-    "lager": "larger",
-    "polymorph": "polly morph",
-    "Starbug": "Star bug",
-    "stasis": "staysis",
-}
 HEAD = """<!doctype html>
 <html lang="en-GB">
 <head>
@@ -65,8 +51,7 @@ audio {{ flex: 0 1 17rem; height: 2.25rem; }}
 <p class="quiet">{count} examples, all made by <a href="https://github.com/crowdwave/holly">the current version</a>.
 Press play, or select a sentence to open its recording.</p>
 <p class="quiet">The lines are new, written in affectionate tribute to <cite>Red Dwarf</cite>. This is a fan's nod, not connected
-with or approved by the makers of the programme, and the voice is not based on any of its actors. A few words, such as
-Kochanski, were spelt as they sound for Holly to read.</p>
+with or approved by the makers of the programme, and the voice is not based on any of its actors.</p>
 """
 
 
@@ -77,7 +62,6 @@ def main() -> None:
     (DOCS / "audio").mkdir(exist_ok=True)
 
     def record(number: int, text: str) -> None:
-        text = re.sub(r"\w+", lambda word: RESPELT.get(word[0], word[0]), text)
         with tempfile.TemporaryDirectory() as folder:
             wav = pathlib.Path(folder) / "speech.wav"
             subprocess.run([program, "--rate", str(RATE), "--text", text, "--wav", wav], check=True)

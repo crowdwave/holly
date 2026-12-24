@@ -88,8 +88,8 @@ or two phonemes. All the trees were pruned together to 6,000 bytes.
 
 **Exceptions.** Words the trees get wrong are stored as corrections: which
 letters are wrong, and what they should be. Words were chosen by how much
-everyday text each byte puts right. There are 1,179 of them, in a budget of
-6,000 bytes before packing.
+everyday text each byte puts right. There are 2,350 of them, which is as many
+as the packed format can hold. A few are names chosen by hand.
 
 **Endings** such as *-ed* and *-ing* are handled by rules, kept only if they
 fixed more words than they broke.
@@ -97,11 +97,12 @@ fixed more words than they broke.
 | Measured result | |
 |---|---|
 | Words never seen in training, exactly right including stress | 61.9 % |
-| Running words, for words in the training dictionary | 98.5 % |
+| Running words, for words in the dictionary (released tables) | 99.4 % |
 
-Those figures come from a version trained with a tenth of Britfone kept back.
-The released tables were then trained on all of it. Tables three times the
-size scored 71.1 % and 99.6 %.
+The first figure comes from a version trained with a tenth of Britfone kept
+back. The released tables were then trained on all of it, so the second counts
+words they have seen. Letter rules three times the size got 71.1 % of unseen
+words right.
 
 ## 2. Timing
 
@@ -305,10 +306,9 @@ On the first version this halved the size of the engine, from 111.0 KB to
 
 This page gives the data, methods and settings. **The scripts that did the work
 are not in this repository**, so repeating it today means writing them again.
-If you would find them useful, please open an issue.
 
 A repeat will not be identical to the last digit, because graphics cards differ,
-but should land very close, as the second fit above did.
+but should land very close.
 
 ## References
 

@@ -27,11 +27,11 @@ accords AX0 K AO1 D Z
 accountant AX0 K AW1 N T AX0 N T
 accounts AX0 K AW1 N T S
 accrue AX0 K R Y UW1
-accurate AX0 K Y UA1 R EY2 T
+accurate AE1 K Y UH0 R IH0 T
 ach AE1 K
 ache AE1 K
 acierno AX0 S IA1 N OW0
-acknowledged AE2 K N OH2 L EH1 JH D
+acknowledged AX0 K N OH1 L IH0 JH D
 acquaintances AX0 K W EY1 N T AX0 N S IH0 Z
 acre AE1 K AX0
 across AX0 K R OH1 S
@@ -64,7 +64,7 @@ adventurous AX0 D V EH1 N CH AX0 R AX0 S
 advertisements AX0 D V ER1 T IH0 Z M AX0 N T S
 advise AX0 D V AY1 Z
 advisory AX0 D V IH1 Z AX0 R IY0
-advocate AX0 D V AX0 K EY1 T
+advocate AE1 D V AX0 K EY2 T
 ady EY1 D IY0
 aeronauticas EA2 R AX0 N AO1 T IH0 K AX0 Z
 aerosol EA2 R OW1 S AX0 L
@@ -92,6 +92,7 @@ ain't EY1 N T
 airconditioner EA2 K AX0 N D IH1 SH AX0 N AX0
 airliner EA1 L AY2 N AX0
 airlines EA1 L AY2 N Z
+airlock EA1 L OH2 K
 airworthiness EA1 W ER2 DH IH0 N IH0 S
 aitch EY1 CH
 aker EY1 K AX0
@@ -116,7 +117,7 @@ alikes AX0 L AY1 K S
 alive AX0 L AY1 V
 alkire AE2 L K AY1 AX0
 allele AX0 L IY1 L
-allen AX1 L AX0 N
+allen AE1 L AX0 N
 alleys AE1 L IY0 Z
 allnet AO1 L N IH0 T
 alloted AX0 L OW1 T IH0 D
@@ -153,9 +154,9 @@ anaesthesia AE2 N S TH IY1 ZH AX0
 anaesthesiologist AE2 N S TH IY2 Z IH0 OH1 L AX0 JH IH0 S T
 analogous AE1 N AX0 L AX0 G AX0 S
 analysts AE2 N AE1 L IH0 S T S
-analyzed AE2 N AE1 L AY2 Z D
+analyzed AE1 N AX0 L AY2 Z D
 anarchy AE2 N AA1 CH IY0
-anchor AE1 N K AX0
+anchor AE1 NG K AX0
 ancona AE2 N K OW1 N AX0
 andre AE1 N D AX0
 andry AE1 N D R IY0
@@ -173,7 +174,7 @@ anorexia AX0 N AX0 R IY1 K S IA0
 anstice AA1 N S T IH0 S
 anthem AE1 N DH AX0 M
 antidisestablishmentarianism AE2 N T IH0 D IH0 Z S T AE2 B L IH0 SH M EH2 N T EA1 R IA0 N IH2 Z AX0 M
-antique AE2 N T IY1 K
+antique AE0 N T IY1 K
 antisense AE2 N T IH0 Z EH1 N S
 antoniu's AE0 N T OW1 N IA0 UW0 Z
 anybody EH1 N IH0 B OH2 D IY0
@@ -200,10 +201,10 @@ aramony AX0 R AX0 M AX0 N IY1
 arbitrary AA1 B IH0 T R AX0 R IY0
 arbitrators AA1 B IH0 T R EY2 T AX0 Z
 arbor AA1 B AX0
-arched AA1 K T
-architecture AA2 K IH0 T EH1 K CH AX0
+arched AA1 CH T
+architecture AA1 K IH0 T EH2 K CH AX0
 arcuri AA2 K Y UA1 R IY0
-arenas EA1 R IH0 N AX0 Z
+arenas AX0 R IY1 N AX0 Z
 argonne AA2 G OH1 N
 arid EA1 R IH0 D
 aristede AX0 R IH2 S T IY1 D
@@ -214,6 +215,7 @@ armenia AA2 M IY1 N IA0
 armentor AA1 M AX0 N T AX0
 arms AA1 M Z
 arn AA1 N
+arnold AA1 N AX0 L D
 arnzen AA1 N Z AX0 N
 arreguin AX0 R IH1 G IH0 N
 arrested AX0 R EH1 S T IH0 D
@@ -244,7 +246,7 @@ attorney AX0 T ER1 N IY0
 attributes AX0 T R IH1 B Y UW0 T S
 attribution AX0 T R IH2 B Y UW1 SH AX0 N
 audas AO1 D AX0 Z
-audio AO1 D IH0 OW0
+audio AO1 D IH0 OW2
 aufiero AO2 F IH1 R OW0
 aumiller AO1 M IH0 L AX0
 austerity AO1 S T AX0 R IH0 T IY0
@@ -271,10 +273,11 @@ backdrop B AE1 K D R AX0 P
 backpedaling B AE2 K P IH0 D EY1 L IH0 NG
 backside B AE1 K S AY2 D
 backslid B AE1 K S L IH0 D
-bacteria's B AE2 K T IA1 R IA0 Z
+bacteria's B AE0 K T IA1 R IA0 Z
 bacterial B AE2 K T IA1 R IA0 L
 bacterium B AE2 K T IA1 R IA0 M
 baer B EA1 AX0
+bagel B EY1 G AX0 L
 bagnell B AE1 G N AX0 L
 bahamas B AX1 HH AX0 M AX0 Z
 baig B EY1 G
@@ -301,7 +304,7 @@ barbanel B AA1 B EY2 N AX0 L
 barbara B AA1 B R AX0
 barbie's B AA1 B IY0 Z
 bardolph B AA1 D OW2 L F
-bargains B AA2 G EY1 N Z
+bargains B AA1 G IH0 N Z
 barile B AX0 R AY1 L
 barletta B AA2 L EH1 T AX0
 barnet B AA1 N IH0 T
@@ -392,8 +395,8 @@ billing B IH1 L IH0 NG
 billion B IH1 L Y AX0 N
 billman B IH1 L M AX0 N
 bin B IH1 N
-binding B IH1 N D IH0 NG
-binds B IH1 N D Z
+binding B AY1 N D IH0 NG
+binds B AY1 N D Z
 biocine B AY2 AX0 S AY1 N
 biologist B AY1 AX0 L AX0 JH IH0 S T
 biophysics B AY1 OW0 F IH0 S IH0 K S
@@ -442,7 +445,7 @@ boiler B OY1 L AX0
 boise B OY1 Z
 boldness B OW1 L D N IH0 S
 bollettieri B OH2 L L EH2 T IH1 R IY0
-bollocks B OH1 L L AX0 K S
+bollocks B OH1 L AX0 K S
 boman B OW1 M AX0 N
 bonavia B OH2 N EY1 V IA0
 bongers B OH1 N JH AX0 Z
@@ -555,10 +558,10 @@ burnam B ER1 N AX0 M
 burress B AH1 R IH0 S
 burwell B ER1 W EH2 L
 bushings B AH1 SH IH0 NG Z
-businessman B IH1 Z IH0 N IH0 S M AX0 N
+businessman B IH1 Z N IH0 S M AE2 N
 busse B AH1 S
 bustling B AH1 S T L IH0 NG
-butchers B AH1 CH AX0 Z
+butchers B UH1 CH AX0 Z
 butenhoff B IH2 T AX0 N HH OH1 F
 butthead B AH1 T TH HH EH2 D
 button B AH1 T AX0 N
@@ -571,11 +574,11 @@ cablevision's K EY2 B L EH2 V IH1 ZH AX0 N Z
 cad K AE1 D
 cadet K EY1 D IH0 T
 cadwallader K AE1 D W AX0 L EY2 D AX0
-caesar K S AX1
+caesar S IY1 Z AX0
 cahasa K AX0 HH AA1 S AX0
 cala K AA1 L AX0
 calderon K AO1 L D AX0 R AX0 N
-calendars K AX0 L EH1 N D AX0 Z
+calendars K AE1 L IH0 N D AX0 Z
 california's K AE2 L IH0 F AO1 N Y AX0 Z
 caller K AE1 L AX0
 calmes K AA1 L M Z
@@ -584,7 +587,7 @@ camel K AE1 M AX0 L
 camelot K AE1 M L OH2 T
 campaigner K AE2 M P EY1 N AX0
 camuso K AX0 M Y UW1 S OW0
-canal K AX1 N AX0 L
+canal K AX0 N AE1 L
 canberra K AE1 N B AX0 R AX0
 canchola K AE2 N CH OW1 L AX0
 candidate K AE1 N D IH0 D EY2 T
@@ -595,13 +598,13 @@ cannibal K AE1 N IH0 B AX0 L
 canrad K AE1 N R AX0 D
 cans K AE1 N Z
 cant K AE1 N T
-canvassed K AE1 N V AE2 S T
+canvassed K AE1 N V AX0 S T
 cap K AE1 P
 capabilities K AX0 P AX0 B IH1 L IH0 T IY0 Z
 capability K AX0 P AX0 B IH1 L IH0 T IY0
 capistrano K AE2 P IH0 S T R AA1 N OW0
 capote's K AX1 P AX0 T Z
-capsules K AE1 P S Y UH0 L Z
+capsules K AE1 P S UW0 L Z
 caramelise K AX0 R AX0 M L AY1 Z
 carboxylic K AA1 B AX0 K S IH0 L IH0 K
 cardiac K AA1 D IH0 AE2 K
@@ -626,7 +629,7 @@ carstarphen K AA1 S T AA2 F AX0 N
 caruso K AX0 R UW1 S OW0
 casbah K AA1 S B AX0
 cashin K AE1 SH IH0 N
-casinos K AE1 S IH0 N OW0 Z
+casinos K AX0 S IY1 N OW0 Z
 cassar K AE1 S AX0
 casserole K AE1 S AX0 R OW2 L
 castagna K AA2 S T AE1 G N AX0
@@ -656,7 +659,7 @@ century S EH1 N CH AX0 R IY0
 cerami S AX0 R AE1 M IY0
 cerebral S EH1 R B R AX0 L
 certain S ER1 T AX0 N
-certificate S ER1 T IH0 F IH0 K EY2 T
+certificate S AX0 T IH1 F IH0 K IH0 T
 certify S ER1 T IH0 F AY2
 cevallos S EH1 V AX0 L OW0 Z
 chagall CH AE1 G AX0 L
@@ -712,9 +715,9 @@ churches CH ER1 CH IH0 Z
 ciaccia AX1 AX0
 cicippio S IH2 S IH1 P IH0 OW0
 cimorelli S IH2 M AX0 R EH1 L IY0
-cinema S AY2 N EH1 M AX0
+cinema S IH1 N AX0 M AX0
 cipollone S IH2 P OW2 L OW1 N
-circuits S ER2 K Y UW1 IH0 T S
+circuits S ER1 K IH0 T S
 ciresi S AY2 AX0 EH1 S IY0
 cities' S IH1 T IY0 Z
 civet S AY1 V IH0 T
@@ -732,15 +735,15 @@ cleanly K L IY1 N L IY0
 clear K L IA1
 clearing K L IA1 R IH0 NG
 clemensen K L EH2 M EH1 N S AX0 N
-clerks K L AX1 K S
+clerks K L AA1 K S
 click K L IH1 K
 clim K L IH1 M
 climbed K L AY1 M D
 clinton's K L IH1 N T AX0 N Z
 clogs K L OH1 G Z
 close K L OW1 S
-closed K L OW1 S D
-closing K L OW1 S IH0 NG
+closed K L OW1 Z D
+closing K L OW1 Z IH0 NG
 clots K L OH1 T S
 clout K L AW1 T
 clove K L OW1 V
@@ -775,15 +778,15 @@ colosi K AH2 L OW1 S IY0
 colours K AH1 L AX0 Z
 columns K OH1 L AX0 M Z
 colville K OW1 L V IH2 L
-com K AX1 M
-comb K AX1 M
+com K OH1 M
+comb K OW1 M
 comdisco K AX0 M D IH1 S K OW0
 comfy K AH1 M F IY0
 comins K OH1 M IH0 N Z
 commentators K AX0 M AX0 N T EY1 T AX0 Z
-commented K AX0 M EH1 N T IH0 D
-commenting K AX0 M EH1 N T IH0 NG
-comments K AX1 M AX0 N T S
+commented K OH1 M EH0 N T IH0 D
+commenting K OH1 M EH0 N T IH0 NG
+comments K OH1 M EH0 N T S
 commerce K AX0 M ER1 S
 committees' K AX0 M IH2 T IY1 Z
 commodities K AX0 M AX0 D IH1 T IY0 Z
@@ -793,16 +796,16 @@ compellingly K AX0 M P EH1 L IH0 NG L IY0
 competent K AX0 M P IH1 T AX0 N T
 compilation K AX0 M P IH0 L EY1 SH AX0 N
 compiled K AX0 M P IH1 L D
-complex K AX0 M P AX0 L EH1 K S
+complex K AX0 M P L EH1 K S
 complicates K AX0 M P L IH0 K EY1 T S
-compounds K AX0 M P AW1 N D Z
+compounds K OH1 M P AW0 N D Z
 comprehensive K AX0 M P R IH0 HH EH1 N S IH0 V
 compression K AX0 M P R EH1 SH AX0 N
-compromises K AX0 M P R AX0 M AY1 Z IH0 Z
+compromises K OH1 M P R AX0 M AY2 Z Z
 computers K AX0 M P Y UW1 T AX0 Z
 computing K AX0 M P Y UW1 T IH0 NG
 compuware K AX0 M P Y UH0 W EA1
-concentration K AX0 N S AX0 N T R EY1 SH AX0 N
+concentration K OH2 N S AX0 N T R EY1 SH AX0 N
 concepcion K AX0 N S EH1 P AX0 N
 concerning K AX0 N S ER1 N IH0 NG
 concise K AX0 N S AY1 Z
@@ -811,8 +814,8 @@ concorde K AX0 N K AO1 D
 condones K AX0 N D OW1 N Z
 conferee K AX0 N F R IY1
 confess K AX0 N F EH1 S
-confidential K AX0 N F IH0 D EH1 N SH AX0 L
-conflicting K AX0 N F L IH1 K T IH0 NG
+confidential K OH2 N F IH0 D EH1 N SH AX0 L
+conflicting K OH1 N F L IH0 K T IH0 NG
 conforms K AX0 N F AO1 M Z
 confusion K AX0 N F Y UW1 ZH AX0 N
 conglomerates K AX0 G L AX0 M AX0 R EY1 T S
@@ -834,7 +837,7 @@ contact K AX0 N T AE1 K T
 contained K AX0 N T EY1 N D
 contamination K AX0 N T AX0 M IH0 N EY1 SH AX0 N
 contented K AX0 N T EH1 N T IH0 D
-continent K AX0 N T IH1 N AX0 N T
+continent K OH1 N T IH0 N AX0 N T
 continuum K AX0 N T IH1 N Y UW0 M
 contoured K AX1 N T AX0 D
 contracting K AX0 N T R AE1 K T IH0 NG
@@ -852,13 +855,13 @@ cooing K OY1 IH0 NG
 cooling K UW1 L IH0 NG
 coons K UW1 N Z
 coop K UW1 P
-cooperate K UW1 P AX0 R EY2 T
-cooperation K UW2 P AX0 R EY1 SH AX0 N
+cooperate K OW0 OH1 P AX0 R EY2 T
+cooperation K OW0 OH2 P AX0 R EY1 SH AX0 N
 copelco K OW2 P EH1 L K OW0
 coppernoll K OH1 P AX0 N OW2 L
 cops K OH1 P S
-coral K AO1 R AX0 L
-corals K AX1 R AX0 L Z
+coral K OH1 R AX0 L
+corals K OH1 R AX0 L Z
 cordis K AO1 D IH0 S
 corinthian K AX0 R IH1 N TH IA0 N
 corne K AO1 N
@@ -866,8 +869,8 @@ corners K AO1 N AX0 Z
 corns K AO1 N Z
 coronary K AX0 R AX0 N AX0 R IY1
 corp K AO1 P
-corporate K AO1 P AX0 R EY2 T
-corps K AO1 P S
+corporate K AO1 P R IH0 T
+corps K AO1
 correale K AX0 R IY1 L
 correction K AX0 R EH1 K SH AX0 N
 correctly K AX0 R EH1 K T L IY0
@@ -917,7 +920,7 @@ critiques K R IH2 T IY1 K S
 croak K R OW1 K
 crogan K R OW1 G AX0 N
 croissant K R OY1 S AX0 N T
-crooked K R UH1 K T
+crooked K R UH1 K IH0 D
 crookshank K R UH1 K SH AX0 NG K
 crossfield K R OH1 S F IY2 L D
 crounse K R AW1 N S
@@ -942,7 +945,7 @@ curbelo K ER2 B EH1 L OW0
 curl K ER1 L
 curran K AH1 R AX0 N
 curricula K AH2 R IH1 K Y UH0 L AX0
-curtains K ER2 T EY1 N Z
+curtains K ER1 T AX0 N Z
 curvin K ER1 V IH0 N
 customize K AH1 S T AX0 M AY2 Z
 customizing K AH1 S T AX0 M AY2 Z IH0 NG
@@ -970,7 +973,7 @@ dantonio D AE2 N T OW1 N IH0 OW0
 dardis D AA1 D IH0 S
 darkness D AA1 K N IH0 S
 darnall D AA1 N AX0 L
-darren D AE1 R N
+darren D AE1 R AX0 N
 darts D AA1 T S
 darville D AA1 V IH2 L
 datacopy D EY1 T AX0 K AX0 P IY0
@@ -1001,7 +1004,7 @@ deductibles D IH0 D AH1 K T IH0 B AX0 L Z
 deer D IA1
 deetz D IY1 T S
 default D IH0 F AO1 L T
-defences D IH1 F AX0 N S IH0 Z
+defences D IH0 F EH1 N S Z
 defensible D IH0 F EH1 N S IH0 B AX0 L
 deficiency D IH0 F IH1 SH AX0 N S IY0
 deflecting D IH0 F L EH1 K T IH0 NG
@@ -1012,8 +1015,8 @@ deiters D AY1 T AX0 Z
 delahunt D IH0 L AX0 HH AH1 N T
 delbarco D EH2 L B AA1 K OW0
 delfs D EH1 L F S
-deliberately D IH0 L IH1 B AX0 R IH0 T L IY0
-delicate D EH1 L IH0 K EY2 T
+deliberately D IH0 L IH1 B R IH0 T L IY0
+delicate D EH1 L IH0 K IH0 T
 delinquency D IH0 L IH1 NG K W AX0 N S IY0
 deliver D IH0 L IH1 V AX0
 delmastro D EH2 L M AE1 S T R OW0
@@ -1023,7 +1026,7 @@ delvecchio D EH2 L V EH1 K IH0 OW0
 demas D EH1 M AX0 Z
 demetre D IH1 M AX0 T AX0
 demobilises D IH0 M AX0 B IH0 L AY1 Z IH0 Z
-democratic D IH0 M AX0 K R AE1 T IH0 K
+democratic D EH2 M AX0 K R AE1 T IH0 K
 demolish D IH1 M AX0 L IH0 SH
 demolition D IH0 M AX0 L IH1 SH AX0 N
 demonizer D IH0 M AX0 N AY1 Z AX0
@@ -1036,7 +1039,7 @@ denote D IH0 N OW1 T
 dente D EH1 N T
 denver D EH1 N V AX0
 deon D IH1 N
-depend D IH1 P AX0 N D
+depend D IH0 P EH1 N D
 dependence D IH0 P EH1 N D AX0 N S
 depersonalise D IH0 P AX0 S AX0 N AX0 L AY1 Z
 depose D IH0 P OW1 Z
@@ -1047,7 +1050,7 @@ derived D EH2 R AY1 V D
 deriving D EH2 R AY1 V IH0 NG
 derring D EH1 R IH0 NG
 descendants D IH0 S EH1 N D AX0 N T S
-descent D IH1 S AX0 N T
+descent D IH0 S EH1 N T
 describing D IH0 S K R AY1 B IH0 NG
 deshane D IH0 SH EY1 N
 designation D IH0 Z IH0 G N EY1 SH AX0 N
@@ -1075,9 +1078,9 @@ dicing D AY1 S IH0 NG
 dictates D IH1 K T EY2 T S
 dictionary D IH1 K SH AX0 N AX0 R IY0
 died D AY1 D
-diego's D IY1 G OW0 Z
+diego's D IH0 EY1 G OW0 Z
 dies D AY1 Z
-diets D IY1 T S
+diets D AY1 AX0 T S
 difference D IH1 F R AX0 N S
 differentiate D IH2 F R EH1 N SH IH0 EY2 T
 digennaro D AY0 JH EH2 N AA1 R OW0
@@ -1103,7 +1106,7 @@ discontinue D IH1 S K AX0 N T IH0 N Y UW0
 discovered D IH0 S K AH1 V AX0 D
 discrimination D IH0 S K R IH2 M IH0 N EY1 SH AX0 N
 disdainful D IH0 S D EY1 N F AX0 L
-disguise D IH1 S G IH0 Z
+disguise D IH0 S G AY1 Z
 disharoon D IH0 SH AX0 R UW1 N
 disinformation D IH0 S IH0 N F AO2 M EY1 SH AX0 N
 dismantle D IH1 S M AX0 N T AX0 L
@@ -1123,7 +1126,7 @@ distributors D IH0 S T R IH1 B Y UH0 T AX0 Z
 district D IH1 S T R IH0 K T
 disturbances D IH0 S T ER1 B AX0 N S IH0 Z
 diva D IY1 V AX0
-dividing D IH2 V AY1 D IH0 NG
+dividing D IH0 V AY1 D IH0 NG
 djukanovic JH UW2 K AX0 N OH1 V IH0 K
 dobosz D AX0 B OH1 SH
 dockson D OH1 K S AX0 N
@@ -1197,7 +1200,7 @@ earlier ER1 L IA0
 earliest ER1 L IA0 S T
 earnshaw ER1 N SH AO2
 earth ER1 TH
-earthquake ER2 TH K W OH1 K
+earthquake ER1 TH K W EY2 K
 east IY1 S T
 eastdil IY1 S T D L
 eatmon IY1 T M AX0 N
@@ -1216,7 +1219,7 @@ eczema EH2 CH EH1 M AX0
 edgemon EH1 JH IH0 M AX0 N
 edgy EH1 JH IY0
 edinburgh EH1 D IH0 N B AX0 G
-edition's EH2 D IH1 SH AX0 N Z
+edition's IH0 D IH1 SH AX0 N Z
 edmundson EH2 D M AH1 N D S AX0 N
 eelgrass EH1 L G R AE2 S
 ef EH1 F
@@ -1232,7 +1235,7 @@ eighteen EY1 T IY0 N
 eirich IA1 R IH0 K
 eisner's AY1 S N AX0 Z
 either AY1 DH AX0
-elaine's EH2 L EY1 N Z
+elaine's AX0 L EY1 N Z
 elders' EH1 L D AX0 Z
 elections IH0 L EH1 K SH AX0 N Z
 electorate IH0 L EH1 K T AX0 R EY2 T
@@ -1243,7 +1246,7 @@ elish EH2 L IH1 SH
 ellenbogen EH1 L AX0 N B OW2 JH AX0 N
 ellis's EH1 L IH0 S IH0 Z
 elommal IH0 L OH1 M AX0 L
-elsewhere EH2 L S EH1 F
+elsewhere EH1 L S W EA2
 elswick EH1 L S W IH0 K
 elvis EH1 L V IH0 S
 ely IY1 L IY0
@@ -1258,8 +1261,8 @@ employee EH0 M P L OY1 IY0
 employment EH0 M P L OY1 M AX0 N T
 emptying EH1 M P T IY0 IH0 NG
 encampment IH0 N K AE1 M P M AX0 N T
-encouraged IH1 N K AX0 R IH0 JH D
-encourages IH1 N K AX0 R IH0 JH IH0 Z
+encouraged EH0 N K AH1 R IH0 JH D
+encourages EH0 N K AH1 R IH0 JH Z
 encroach IH0 N K R OW1 CH
 enderle EH1 N D AX0 AX0 L
 endorse EH0 N D AO1 S
@@ -1276,15 +1279,15 @@ enlarge IH0 N L AA1 JH
 ennes EH1 N N Z
 enquiry IH0 N K W AY1 R IY0
 enron's EH1 N R AX0 N Z
-ensure IH1 N SH AX0
-ensures IH1 N SH AX0 Z
+ensure EH0 N SH AO1
+ensures EH0 N SH AO1 Z
 entanglement IH0 N T AE1 NG G AX0 L M AX0 N T
 enter EH1 N T AX0
-enterprises EH2 N T AX0 P R AY1 Z IH0 Z
+enterprises EH1 N T AX0 P R AY2 Z Z
 enters EH1 N T AX0 Z
 entitles EH2 N T IH1 T AX0 L Z
 entryway EH1 N T R IH0 W EY2
-envelope IH0 N V EH1 L OW2 P
+envelope EH1 N V AX0 L OW2 P
 environmental IH0 N V AY2 R AX0 N M EH1 N T AX0 L
 enyart IY2 N AY2 AA1 T
 epidermal EH1 P IH0 D AX0 M AX0 L
@@ -1293,7 +1296,7 @@ equal IY1 K W AX0 L
 equalises IY2 K W OH1 L AY2 Z IH0 Z
 equals IY1 K W AX0 L Z
 equity IH1 K W IH0 T IY0
-equivalent IH1 K W IH0 V AX0 L AX0 N T
+equivalent IH0 K W IH1 V AX0 L AX0 N T
 eradicable IH0 R AE1 D IH0 K AX0 B AX0 L
 erection IH0 R EH1 K SH AX0 N
 eritrean EH1 R IH0 T R N
@@ -1307,7 +1310,7 @@ esh EH1 SH
 espinal EH1 S P IH0 N AX0 L
 essex EH1 S EH2 K S
 essman EH1 S M AX0 N
-establishment EH2 S T AE1 B L IH0 SH M AX0 N T
+establishment IH0 S T AE1 B L IH0 SH M AX0 N T
 estimable EH1 S T IH0 M AX0 B AX0 L
 estimation EH2 S T IH0 M EY1 SH AX0 N
 ethelda EH2 TH EH1 L D AX0
@@ -1315,7 +1318,7 @@ ethnicity EH2 TH N IH1 S IH0 T IY0
 etruscan EH2 T R AH1 S K AX0 N
 eulogies Y UW1 L AX0 JH IY0 Z
 eurodollar Y UA1 R AX0 D OW2 L AX0
-european Y UA1 R AX0 P N
+european Y UA2 R AX0 P IY1 AX0 N
 eva IY1 V AX0
 evacuated IH0 V AE1 K Y UH0 EY2 T IH0 D
 evaluating IH0 V AE1 L Y UH0 EY2 T IH0 NG
@@ -1324,20 +1327,20 @@ evaporating IH0 V AX0 P AX0 R EY1 T IH0 NG
 eventually IH0 V EH1 N CH UA0 L IY0
 everhart EH1 V AX0 HH AA2 T
 evilsiser EH1 V IH0 L S AY2 Z AX0
-evolution IH0 V AX0 L UW1 SH AX0 N
+evolution IY2 V AX0 L UW1 SH AX0 N
 evolutionary IH0 V AX0 L UW1 SH AX0 N AX0 R IY0
 exabyte IH0 G Z AE1 B AY2 T
 exceeded IH0 K S IY1 D IH0 D
 exceptional IH0 K S EH1 P SH AX0 N AX0 L
 excessive IH0 K S EH1 S IH0 V
-excitement IH1 K S IH0 T M AX0 N T
+excitement IH0 K S AY1 T M AX0 N T
 excommunicated IH0 K S K AX0 M Y UW1 N IH0 K EY2 T IH0 D
-execution EH2 G Z IH0 K Y UW1 SH AX0 N
+execution EH2 K S IH0 K Y UW1 SH AX0 N
 exemplum EH2 G Z EH1 M P L AX0 M
 exemption EH2 G Z EH1 M P SH AX0 N
 exhibition IH0 G Z IH2 B IH1 SH AX0 N
 exhumation IH0 G Z Y UH0 M EY1 SH AX0 N
-exile EH2 G Z AY1 L
+exile EH1 G Z AY0 L
 expansions IH1 K S P AX0 N SH AX0 N Z
 experiment IH0 K S P EH1 R IH0 M AX0 N T
 expiratory IH1 K S P IH0 R AX0 T AX0 R IY0
@@ -1398,7 +1401,7 @@ female's F IY1 M EY2 L Z
 fenney F EH1 N IY0
 fergeson F ER1 JH IH0 S AX0 N
 ferocity F AX0 R AX0 S IH1 T IY0
-ferrari F EH2 R AA1 R IY0
+ferrari F AX0 R AA1 R IY0
 ferris F EH1 R IH0 S
 fervid F ER1 V IH0 D
 fett F EH1 T
@@ -1502,7 +1505,7 @@ fromer F R OW1 M AX0
 frost F R OH1 S T
 frown F R AW1 N
 frownfelter F R AW1 N F AX0 L T AX0
-frustration F R AH2 S T R EY1 SH AX0 N
+frustration F R AH0 S T R EY1 SH AX0 N
 fryman F R AY1 M AX0 N
 fugett F Y UW1 JH IH0 T
 fulcher F UH1 L CH AX0
@@ -1552,6 +1555,7 @@ gay G EY1
 gayer G EY1 AX0
 gays G EY1 Z
 gazed G EY1 Z D
+gazpacho G AX0 S P AE1 CH OW0
 gearhart JH IA1 HH AA2 T
 geffen JH EH1 F AX0 N
 geise G AY1 S
@@ -1695,7 +1699,7 @@ hajj HH AE1 JH JH
 hale HH EY1 L
 halebopp HH AX0 L B OH1 P
 half HH AA1 F
-halfway HH AO1 L F W EY2
+halfway HH AA1 F W EY0
 halifax HH AE1 L IH0 F AX0 K S
 hallen HH AE1 L AX0 N
 hallum HH AE1 L AX0 M
@@ -1722,7 +1726,7 @@ harem HH EA1 R AX0 M
 harkey HH AA1 K IY0
 harm HH AA1 M
 harming HH AA1 M IH0 NG
-harold's HH AX0 R OW1 L D Z
+harold's HH AE1 R AX0 L D Z
 harried HH AE1 R IY0 D
 harrow HH AE1 R OW0
 harsh HH AA1 SH
@@ -1732,7 +1736,7 @@ haryana HH EA2 R Y AA1 N AX0
 haske HH AE1 S K
 hassle HH AA1 Z AX0 L
 hastert HH AA1 S T AX0 T
-hastings HH AA1 S T IH0 NG Z
+hastings HH EY1 S T IH0 NG Z
 hatch HH AE1 CH
 haton HH AE1 T AX0 N
 haughty HH AO1 T IY0
@@ -1741,7 +1745,7 @@ havoc HH AE1 V AX0 K
 havranek HH AE1 V R EY2 N AX0 K
 hayashida HH AX0 SH IY1 D AX0
 haystacks HH EY1 S T AA2 K S
-hazards HH AX1 Z AX0 D Z
+hazards HH AE1 Z AX0 D Z
 head HH EH1 D
 headcheese HH EH2 D CH IY1 Z
 headline HH EH1 D L AY2 N
@@ -1815,6 +1819,7 @@ hoilman HH OY1 L M AX0 N
 holders' HH OW1 L D AX0 Z
 hollars HH OH1 L AX0 Z
 holliston HH OH1 L IH0 S T AX0 N
+hologram HH OH1 L AX0 G R AE2 M
 holroyd HH OW2 L R OY1 D
 holub HH OW1 L AX0 B
 holyhead HH OH1 L IH0 HH EH2 D
@@ -1846,7 +1851,7 @@ housecleaning HH AW2 S EH2 K L IY1 N IH0 NG
 houses HH AW1 Z IH0 Z
 housewares HH AW1 S W AX0 Z
 housewives HH AW1 S W AY2 V Z
-houston HH AW1 S T AX0 N
+houston HH Y UW1 S T AX0 N
 hovered HH AH1 V AX0 D
 howie HH OW2 AW1 IY0
 hp EY1 CH P IY1
@@ -1887,19 +1892,19 @@ identified AY0 D EH1 N T IH0 F AY2 D
 idolizes AY1 D AX0 L AY2 Z IH0 Z
 igneous IH1 G N IA0 S
 ignorance IH1 G N AX0 R AX0 N S
-ignoring IH1 G N AX0 R IH0 NG
+ignoring IH0 G N AO1 R IH0 NG
 ikon IH2 K OH1 N
 illinois's IH0 L IH0 N OY1 S IH0 Z
 illustrate IH0 L AH1 S T R EY2 T
 illustrated IH0 L AH1 S T R EY2 T IH0 D
 illustrations IH0 L AH2 S T R EY1 SH AX0 N Z
 image IH1 M IH0 JH
-images IH1 M IH0 JH Z
+images IH1 M IH0 JH IH0 Z
 imagineer IH0 M AE2 JH IH0 N IA1
 imitative IH1 M IH0 T AX0 T IH0 V
-immediate IH0 M IY1 D IH0 EY2 T
+immediate IH0 M IY1 D IA0 T
 immediately IH0 M IY1 D IA0 T L IY0
-immigration IH0 M IH0 G R EY1 SH AX0 N
+immigration IH2 M IH0 G R EY1 SH AX0 N
 immolating IH0 M AX0 L EY1 T IH0 NG
 imnet IH1 M N IH0 T
 impeaching IH0 M P IY1 CH IH0 NG
@@ -1913,9 +1918,9 @@ inadequate IH0 N EY1 D IH0 K W EY2 T
 inane IH0 N EY1 N
 inaudibly IH0 N AO1 D IH0 B L IY0
 incensed IH0 N S EH1 N S T
-inches IH1 N K IH0 Z
+inches IH1 N CH IH0 Z
 inclines IH0 N K L AY1 N Z
-incoming IH0 N K AH1 M IH0 NG
+incoming IH1 N K AH2 M IH0 NG
 incorporating IH0 N K AO1 P AX0 R EY2 T IH0 NG
 increase IH1 N K R IY2 S
 indecency IH1 N D IH0 S AX0 N S IY0
@@ -1950,27 +1955,27 @@ inline IH0 N L AY1 N
 innerspace IH0 N AX0 S P EY1 S
 innovation IH0 N AX0 V EY1 SH AX0 N
 inordinately IH0 N AO1 D IH0 N IH0 T L IY0
-insects IH0 N S EH1 K T S
+insects IH1 N S EH2 K T S
 insert IH1 N S AX0 T
 inserting IH0 N S ER1 T IH0 NG
 inspector IH0 N S P EH1 K T AX0
 inspectorate IH0 N S P EH1 K T AX0 R EY2 T
 inspire IH0 N S P AY1 AX0
 installations IH0 N S T AX0 L EY1 SH AX0 N Z
-institution's IH0 N S T IH0 T Y UW1 SH AX0 N Z
+institution's IH2 N S T IH0 T Y UW1 SH AX0 N Z
 instruments IH1 N S T R AX0 M AX0 N T S
 insulin IH1 N S Y UH0 L IH0 N
 insulted IH0 N S AH1 L T IH0 D
 integer IH1 N T IH0 G AX0
 intellicorp IH2 N T AX0 L IH0 K AO1 P
-intelligent IH1 N T AX0 L IH0 JH AX0 N T
+intelligent IH0 N T EH1 L IH0 JH AX0 N T
 intend IH0 N T EH1 N D
 interceptor IH2 N T AX0 S EH1 P T AX0
 interested IH1 N T R IH0 S T IH0 D
 interfaces IH2 N T AX0 F EY1 S IH0 Z
 intergenerational IH2 N T AX0 JH IH0 N AX0 R EY1 SH AX0 N AX0 L
 intermedic IH2 N T AX0 M EH1 D IH0 K
-internment IH1 N T AX0 N M AX0 N T
+internment IH0 N T ER1 N M AX0 N T
 interruption IH2 N T AX0 R AH1 P SH AX0 N
 intervals IH1 N T AX0 V AX0 L Z
 intestine IH2 N T EH1 S T IY2 N
@@ -1990,7 +1995,7 @@ irradiate IH0 R EY1 D IH0 EY2 T
 irritation IH0 R IH0 T EY1 SH AX0 N
 isentrope AY1 S AX0 N T R OW2 P
 islands' AY2 Z L AE1 N D Z
-israel's IH2 S R EY1 L Z
+israel's IH1 Z R EY0 L Z
 istanbul IH1 S T AX0 N B AX0 L
 italian IH0 T AE1 L Y AX0 N
 italiana IH0 T EY2 L IH0 AE1 N AX0
@@ -2061,12 +2066,13 @@ karstadt K AA1 S T AA2 T
 kaska K AE1 S K AX0
 kastner K AA1 S T N AX0
 kate K EY1 T
-katherine K AE2 DH AX0 R AY1 N
+katherine K AE1 TH R IH0 N
 katt K AE1 T
 kautzman K AO1 T S M AX0 N
 kays K EY1 Z
 kazan K EY1 Z AX0 N
 kearney's K ER1 N IH0 Z
+kebab K AX0 B AE1 B
 keehner K IY1 N AX0
 kehler K EH1 L AX0
 kekst K EH1 K S T
@@ -2085,7 +2091,7 @@ kharg K AA1 G
 kibell K AY1 B AX0 L
 kicking K IH1 K IH0 NG
 kidding K IH1 D IH0 NG
-kidnap K IH1 D N AX0 P
+kidnap K IH1 D N AE2 P
 kieffer K IY1 F AX0
 kievan K IY1 V AX0 N
 kilday K IH1 L D
@@ -2116,6 +2122,7 @@ knives N AY1 V Z
 knobby N OH1 B IY0
 knotty N OH1 T IY0
 kobler K OH1 B L AX0
+kochanski K AX0 CH AE1 N S K IY0
 koegel K OW1 G AX0 L
 kofler K OH1 F L AX0
 kohut K OW1 HH AX0 T
@@ -2124,7 +2131,7 @@ komansky K AX0 M AX0 N S K IY1
 kongsberg's K OH1 NG S B AX0 G Z
 kooker K UH1 K AX0
 kopko K OH1 P K OW0
-korean K AO2 R IY1 N
+korean K AX0 R IY1 AX0 N
 korell K AX1 R AX0 L
 kos K OH1 Z
 kosmetsky's K OH2 S M EH1 T S K IH0 Z
@@ -2157,6 +2164,7 @@ lacombe L AX0 K OW1 M B
 ladle L EY1 D AX0 L
 ladling L AE1 D L IH0 NG
 lafond L AX1 F AX0 N D
+lager L AA1 G AX0
 lagreca L EY2 G R EH1 K AX0
 laissez L EY1 S AX0 Z
 lake L EY1 K
@@ -2212,7 +2220,7 @@ leeson L IY1 Z AX0 N
 left L EH1 F T
 leftward L EH1 F T W AX0 D
 legal L IY1 G AX0 L
-legally L IY1 G AX0 L L IY0
+legally L IY1 G AX0 L IY0
 leggitt L EH1 G IH0 T
 legion L IY1 JH AX0 N
 legwork L EH1 G W ER2 K
@@ -2229,12 +2237,12 @@ lentil L EH1 N T L
 leonard L EH1 N AX0 D
 leoni L IH0 OW1 N IY0
 lerch L ER1 CH
-lesbians L EH1 S B IA0 N Z
+lesbians L EH1 Z B IA0 N Z
 lesley L EH1 Z L IY0
 lesotho L EH2 S OW1 TH OW0
 lessened L EH1 S AX0 N D
 lesser L EH1 S AX0
-lethal L EH1 TH AX0 L
+lethal L IY1 TH AX0 L
 letterkenny L EH2 T AX0 K EH1 N IY0
 lettuce L EH2 T Y UW1 S
 levay L EH2 V EY1
@@ -2242,7 +2250,7 @@ levi's L EH1 V IH0 Z
 levy L IY1 V IY0
 lew L UW1
 leya L EY1 AX0
-liam L AY1 AX0 M
+liam L IY1 AX0 M
 libelous L AY1 B L AX0 S
 liberal L IH1 B AX0 R AX0 L
 libra L AY1 B R AX0
@@ -2266,7 +2274,7 @@ limousine L IH2 M AX0 S AY1 N
 lince L IH1 N S
 lincolnshire L IH1 N K AX0 L N SH AX0
 lindhorst L IH1 N D HH AX0 S T
-lindsay L IH2 N D S EY1
+lindsay L IH1 N D Z IY0
 line L AY1 N
 linerboard L IH1 N AX0 B AO2 D
 linked L IH1 NG K T
@@ -2294,7 +2302,7 @@ lockaby L OH1 K AX0 B IY0
 locomotion L AX0 K AX0 M OW1 SH AX0 N
 loewen L OW2 Y UW1 AX0 N
 loft L OH1 F T
-logic L OW1 JH IH0 K
+logic L OH1 JH IH0 K
 logistically L OH2 JH IH1 S T IH0 K L IY0
 logo L OW1 G OW0
 lola L OW1 L AX0
@@ -2359,9 +2367,9 @@ mains M EY1 N Z
 mainstay M EY2 N S T EY1
 maintains M EY0 N T EY1 N Z
 majnoon M AE2 JH N UW1 N
-majority M AX0 JH AX0 R IH1 T IY0
+majority M AX0 JH OH1 R IH0 T IY0
 makers M AX1 K AX0 Z
-makeup M AX1 K P
+makeup M EY1 K AH2 P
 maksoud M AE1 K S D
 malaysians M AX0 L EY1 ZH AX0 N Z
 malcolm M AE1 L K AX0 M
@@ -2390,7 +2398,7 @@ marchman M AA1 CH M AX0 N
 mardis M AA1 D IH0 S
 marginally M AA1 JH IH0 N AX0 L IY0
 marietta M AE1 R IH0 T AX0
-marilyn M AE1 R IH0 L AX0 N
+marilyn M AE1 R IH0 L IH0 N
 marinos M AE1 R IH0 N OW0 Z
 marked M AA1 K T
 marketable M AA1 K T AX0 B AX0 L
@@ -2406,7 +2414,7 @@ marting M AA1 T IH0 NG
 marts M AA1 T S
 martyr M AA1 T AX0
 marui M AE1 R Y UW0 IY0
-marvelous M AA1 V L AX0 S
+marvelous M AA1 V AX0 L AX0 S
 mary M EA1 R IY0
 maryland M AE1 R IH0 L AX0 N D
 maryse M AE1 R AY2 Z
@@ -2426,11 +2434,11 @@ mathilda M AE2 TH IH1 L D AX0
 matriculating M EY2 T R IH1 K Y UH0 L EY2 T IH0 NG
 matrix M EY1 T R IH0 K S
 matthausen M AE2 TH HH AO1 Z AX0 N
-matured M AX1 CH AX0 D
+matured M AX0 CH UA1 D
 mauled M AO1 L D
 mave M EY1 V
 maximus M AE1 K S IH0 M AX0 S
-maxwell M AE1 K S W EH2 L
+maxwell M AE1 K S W AX0 L
 mayerson M EY1 AX0 S AX0 N
 mayor M EA1
 mazankowski M AX0 Z AX0 NG K OH1 F S K IY0
@@ -2463,7 +2471,7 @@ meaningful M IY1 N IH0 NG F AX0 L
 mears M IA1 Z
 measured M EH1 ZH AX0 D
 mecca M EH1 K AX0
-mechanics M EH2 K AE1 N IH0 K S
+mechanics M IH0 K AE1 N IH0 K S
 meckes M EH1 K S
 medfacts M EH2 D F AE1 K T S
 medication M EH2 D IH0 K EY1 SH AX0 N
@@ -2482,11 +2490,11 @@ memphis M EH1 M F IH0 S
 menachem M EH1 N AX0 CH AX0 M
 mendonca M EH2 N D OH1 N K AX0
 mennen M EH1 N AX0 N
-mentor M EH1 N T AX0
+mentor M EH1 N T AO2
 mentz M EH1 N T S
-menus M EH1 N AX0 S
+menus M EH1 N Y UW0 S
 meopham M IH1 F AX0 M
-meow M IH1
+meow M IH0 AW1
 mercator M ER1 K EY2 T AX0
 mercier M ER1 S IA0
 meriel M IA1 R IY0 L
@@ -2515,7 +2523,7 @@ midweek M IH2 D W IY1 K
 migliore M IH2 G L IH0 AO1
 mikel M AY1 K AX0 L
 milardo M IH0 L AA1 D OW0
-mild M IH1 L D
+mild M AY1 L D
 militancy M IH1 L IH0 T AX0 N S IY0
 millburn M IH1 L B AX0 N
 millionaires M IH2 L Y AX0 N EA1 Z
@@ -2589,7 +2597,7 @@ mossman M OH1 S M AX0 N
 mostly M OW1 S T L IY0
 mother M AH1 DH AX0
 motifs M OW1 T IH0 F S
-motorcycle M OW2 T AO1 S IH0 K AX0 L
+motorcycle M OW1 T AX0 S AY2 K AX0 L
 motorola M OW2 T AX0 R OW1 L AX0
 motors M OW1 T AX0 Z
 motsinger M OH1 T S IH0 N NG AX0
@@ -2646,7 +2654,7 @@ necessity N EH2 S EH1 S IH0 T IY0
 neddick N EH1 D IH0 K
 needless N IY1 D L IH0 S
 neff N EH1 F
-negotiate N EH2 G OW1 SH IH0 EY2 T
+negotiate N IH0 G OW1 SH IH0 EY2 T
 negotiations N EH2 G OW2 SH IH0 EY1 SH AX0 N Z
 negu N IY1 G UW0
 nein N AY1 N
@@ -2661,7 +2669,7 @@ netflix N EH1 T F L IH0 K S
 network N EH1 T W ER2 K
 neubecker N Y UW2 B EH1 K AX0
 neuromorphic N Y UA1 R AX0 M AX0 F IH0 K
-nevada N EH2 V AA1 D AX0
+nevada N IH0 V AA1 D AX0
 nevarach N EH1 V AX0 R AE2 K
 newbury N Y UW1 B AX0 R IY0
 newcomer N Y UW1 K AX0 M AX0
@@ -2703,7 +2711,7 @@ nosek N OW1 Z AX0 K
 notably N OW1 T AX0 B L IY0
 nothstein N OH1 TH S T AY2 N
 notices N OW1 T IH0 S IH0 Z
-notorious N OW2 T AO1 R IA0 S
+notorious N OW0 T AO1 R IA0 S
 nottingham N OH1 T IH0 NG AX0 M
 novel N OH1 V AX0 L
 novell N AH1 V AX0 L
@@ -2727,19 +2735,19 @@ o'roark OW0 R AO1 K
 o's OW1 Z
 oatman OW1 T M AX0 N
 oberon OH1 B AX0 R AX0 N
-obey OW1 B IY0
+obey OW0 B EY1
 objective AX0 B JH EH1 K T IH0 V
 oblige AX0 B L AY1 JH
 obnoxious AX0 B N OW1 K S IA0 AX0 S
 oboe OW2 B OW1
-observation AX0 B Z AX0 V EY1 SH AX0 N
+observation OH2 B Z AX0 V EY1 SH AX0 N
 observe AX0 B Z ER1 V
 obsessed AX0 B S EH1 S T
 obshchestvennom AX0 B SH CH EH1 S T V AX0 N AX0 M
 ocanas OW0 K AA1 N AX0 Z
 occupational OH2 K Y UH0 P EY1 SH AX0 N AX0 L
 occupations OH2 K Y UH0 P EY1 SH AX0 N Z
-occur OH1 K AX0
+occur AX0 K ER1
 och OW1 K
 oddball OH1 D B AO2 L
 odland OH1 D L AX0 N D
@@ -2771,16 +2779,16 @@ operates OH1 P AX0 R EY2 T S
 operation's OH2 P AX0 R EY1 SH AX0 N Z
 oppermann OH1 P AX0 M AX0 N
 opportunity OH2 P AX0 T Y UW1 N IH0 T IY0
-opposed OH2 P OW1 Z D
+opposed AX0 P OW1 Z D
 optimist OH1 P T IH0 M IH0 S T
 optimization OH2 P T IH2 M AY0 Z EY1 SH AX0 N
 orangutan's AX0 R AX0 NG G Y UH1 T AX0 N Z
-orchestra AO2 K EH1 S T R AX0
+orchestra AO1 K IH0 S T R AX0
 ordeals AO2 D IY1 L Z
 organisation AO2 G AX0 N AY0 Z EY1 SH AX0 N
 organisations AO2 G AX0 N AY0 Z EY1 SH AX0 N Z
 organismic AO2 G AX0 N IH1 S M IH0 K
-origins AX0 R IH1 JH IH0 N Z
+origins OH1 R IH0 JH IH0 N Z
 oriordan AO2 R IA0 AO1 D AX0 N
 orkneys AO1 K N IY0 Z
 ormonde AO2 M OH1 N D
@@ -2795,7 +2803,7 @@ otero OH1 T AX0 R OW0
 ottosen OH2 T OW1 S AX0 N
 ounces AW1 N S IH0 Z
 outcalt AW1 T K AO2 L T
-outcomes AW1 T K AX0 M Z
+outcomes AW1 T K AH2 M Z
 outdoors AW1 T D AX0 Z
 outgained AW2 T G EY1 N D
 outlying AW1 T L IY0 IH0 NG
@@ -2815,7 +2823,7 @@ overt OW1 V AX0 T
 overtaken OW1 V AX0 T EY2 K AX0 N
 overwrite OW2 V AX0 R AY1 T
 owing OW1 IH0 NG
-owls L Z
+owls AW1 L Z
 oxidise OH1 K S IH0 D AY2 Z
 oy OY1
 oye OY1
@@ -2828,7 +2836,7 @@ pae P EY1
 paid P EY1 D
 paighton P EY1 T AX0 N
 pair P EA1
-pakistan P AE1 K IH0 S T AX0 N
+pakistan P AA1 K IH0 S T AA2 N
 pal P AE1 L
 pal's P AE1 L Z
 palest P AE1 L IH0 S T
@@ -2873,18 +2881,18 @@ patients P EY1 SH AX0 N T S
 patio P AE1 SH OW0
 patriarchate P EY1 T R IA0 AA2 CH EY2 T
 patriot P EY1 T R IA0 T
-patrol P EY1 T R AX0 L
+patrol P AX0 T R OW1 L
 patt P AE1 T
 paulin P AO1 L IH0 N
 pavlic P AE1 V L IH0 K
 paxman P AE1 K S M AX0 N
 payday P EY1 D
-payroll P EA1 R OW2 L
+payroll P EY1 R OW2 L
 paysop P EY1 S AX0 P
 pea P
 peaceful P IY1 S F AX0 L
 peach P IY1 CH
-peanut P IY1 N AX0 T
+peanut P IY1 N AH2 T
 pearcy P IA1 S IY0
 pebble P EH1 AX0 L
 pechin P EH1 CH IH0 N
@@ -2908,7 +2916,7 @@ perfunctory P AX0 F AH1 NG K T AX0 R IY0
 periodically P IA2 R IA0 OH1 D IH0 K L IY0
 periods P IA1 R IA0 D Z
 perjury P AX0 JH AX0 R IY1
-permanently P AX0 M AX0 N AX0 N T L IY1
+permanently P ER1 M AX0 N AX0 N T L IY0
 permissiveness P AX0 M IH1 S IH0 V N IH0 S
 perpetrator's P AX0 P AX0 T R EY1 T AX0 Z
 perrone P R OW1 N
@@ -2934,12 +2942,12 @@ pharmaceutical F AA2 M EY2 S Y UW1 T IH0 K AX0 L
 phenomena F IH0 N AX0 M EH1 N AX0
 phetteplace F EH1 T P L EY2 S
 philippine F IH2 L IH2 P AY1 N
-philosophers F IH1 L AX0 S AX0 F AX0 Z
+philosophers F IH0 L OH1 S AX0 F AX0 Z
 phippen F IH1 P AX0 N
 phosphate F OH1 S F EY2 T
 photocall F OW1 T AX0 K AO2 L
-photographer F OW1 T AX0 G R AX0 F AX0
-photography F OW1 T AX0 G R AX0 F IY0
+photographer F AX0 T OH1 G R AX0 F AX0
+photography F AX0 T OH1 G R AX0 F IY0
 phrase F R EY1 Z
 phung F AH1 NG
 physiology F IH2 Z IH0 OH1 L AX0 JH IY0
@@ -2950,7 +2958,7 @@ pickerel P IH1 K R AX0 L
 pickle P IH1 K AX0 L
 picoult P IH1 K L T
 piepgras P IY1 P G R AX0 Z
-pier P AY1
+pier P IA1
 pifer P AY1 F AX0
 pilant P IH1 L AX0 N T
 piles P AY1 L Z
@@ -2985,7 +2993,7 @@ plescia P L EH1 S AX0
 plocar P L OW1 K AX0
 ploy P L OY1
 ploys P L OY1 Z
-plumber P L AH1 M B AX0
+plumber P L AH1 M AX0
 plump P L AH1 M P
 plunkers P L AH1 NG K AX0 Z
 plural P L Y UA1 R AX0 L
@@ -3007,23 +3015,25 @@ pollute P OH2 L UW1 T
 polsby P OW1 L S B IY0
 polygon P OH1 L IH0 G AX0 N
 polymerize P OH1 L IH0 M AX0 R AY2 Z
+polymorph P OH1 L IH0 M AO2 F
 pomeranian P AX0 M AX0 R EY1 N IA0 N
 pons P OH1 N Z
 pool's P UW1 L Z
 poole P UW1 L
 pools P UW1 L Z
 poplawski P OH2 P L AO1 F S K IY0
+poppadom P OH1 P AX0 D AX0 M
 pops P OH1 P S
 populist P OH1 P Y UH0 L IH0 S T
 porno P AO1 N OW0
 porridge P OH1 R IH0 JH
 porritt P OH1 R IH0 T
 porting P AO1 T IH0 NG
-portrait P AO2 T R EY1 T
+portrait P AO1 T R IH0 T
 positions P AX0 Z IH1 SH AX0 N Z
 pospisil P OH1 S P IH0 Z L
 possibilities P OH2 S IH0 B IH1 L IH0 T IY0 Z
-posters P OH1 S T AX0 Z
+posters P OW1 S T AX0 Z
 postgraduate P OH1 S T G R AX0 D Y UH0 EY2 T
 postmasters P OH1 S T M AA2 S T AX0 Z
 potency P OW1 T AX0 N S IY0
@@ -3048,11 +3058,11 @@ pregnant P R EH1 G N AX0 N T
 prem P R EH1 M
 premium P R EH1 M IA0 M
 prepayment P R IH0 P EY1 M AX0 N T
-prescription P R EH2 S K R IH1 P SH AX0 N
-presentations P R IH0 Z AX0 N T EY1 SH AX0 N Z
+prescription P R IH0 S K R IH1 P SH AX0 N
+presentations P R EH2 Z AX0 N T EY1 SH AX0 N Z
 presenter P R IH0 Z EH1 N T AX0
 preset P R IH1 Z IH0 T
-presidential P R IH0 Z IH0 D EH1 N SH AX0 L
+presidential P R EH2 Z IH0 D EH1 N SH AX0 L
 press P R EH1 S
 pressley P R EH1 Z L IY0
 presume P R IH0 Z Y UW1 M
@@ -3068,9 +3078,9 @@ prindiville P R IH1 N D IH0 V IH2 L
 pris P R IH1 S
 prise P R AY1 Z
 prisoners P R IH1 Z N AX0 Z
-privileged P R IH1 V IH0 L IH0 JH D
+privileged P R IH1 V L IH0 JH D
 privott P R IH1 V OH2 T
-procedure P R OH1 S D AX0
+procedure P R AX0 S IY1 JH AX0
 procession P R AX0 S EH1 SH AX0 N
 procurements P R AX0 K Y UA1 M AX0 N T S
 productions P R AX0 D AH1 K SH AX0 N Z
@@ -3086,25 +3096,25 @@ proofs P R UW1 F S
 propagated P R OH1 P AX0 G EY2 T IH0 D
 property P R OH1 P AX0 T IY0
 proposing P R AX0 P OW1 Z IH0 NG
-propositions P R AX0 P AX0 Z IH1 SH AX0 N Z
+propositions P R OH2 P AX0 Z IH1 SH AX0 N Z
 pros P R OH1 Z
 prosekey P R AX0 Z K IY1
 protease P R AX0 T IY1 S
 protection P R AX0 T EH1 K SH AX0 N
-protein P R AX0 T AY1 N
+protein P R OW1 T IY2 N
 protest P R OW1 T EH0 S T
 protests P R OW1 T EH0 S T S
-protocols P R OW1 T AX0 K OW2 L Z
+protocols P R OW1 T AX0 K OH2 L Z
 protrude P R OH2 T R UW1 D
-proven P R OW1 V AX0 N
+proven P R UW1 V AX0 N
 provine P R AX0 V AY1 N
 prudit P R UW1 D IH0 T
 przywara P ER2 Z IH0 W AO1 R AX0
-psychological S AY2 K OH2 L OH1 JH IH0 K AX0 L
-psychology S AY2 K OH1 L AX0 JH IY0
+psychological S AY2 K AX0 L OH1 JH IH0 K AX0 L
+psychology S AY0 K OH1 L AX0 JH IY0
 psychotherapeutic S AY2 K AX0 TH AX0 R EY2 P Y UW1 T IH0 K
 publication P AH2 B L IH0 K EY1 SH AX0 N
-publicity P AH2 B L IH1 S IH0 T IY0
+publicity P AX0 B L IH1 S IH0 T IY0
 publish P AH1 B L IH0 SH
 puccini P AH2 K S IY1 N IY0
 puglia P AH1 G L IA0
@@ -3112,7 +3122,7 @@ pulmozyme P UH1 L M AX0 Z AY2 M
 punchline P AH1 N CH L AY2 N
 pundit P AH1 N D IH0 T
 punxsutawney P AH2 NG K S Y UH0 T AO1 AW2 N IY0
-purchased P ER2 CH EY1 S T
+purchased P ER1 CH IH0 S T
 purely P Y UA1 L IY0
 purifying P Y UA1 R IH0 F AY2 IH0 NG
 pursuers P ER1 S W AX0 Z
@@ -3166,7 +3176,7 @@ ravelo R EY2 V EH1 L OW0
 raybon R EY1 B AX0 N
 razo R AA1 Z OW0
 re R EY1
-reactor R IH1 K T AX0
+reactor R IH0 AE1 K T AX0
 readjust R IY2 JH AH1 S T
 realisations R L AY0 Z EY1 SH AX0 N Z
 realtors R IH1 L T AX0 Z
@@ -3178,11 +3188,11 @@ rebuilds R IH1 B IH0 L D Z
 rebuilt R IH1 B IH0 L T
 recalled R IH0 K AO1 L D
 recasting R IH0 K AE1 S T IH0 NG
-recipe's R IH1 S IH0 P Z
+recipe's R EH1 S IH0 P IY0 Z
 reckon R EH1 K AX0 N
 recluse R IH0 K L UW1 S
-recognition R IH0 K AX0 G N IH1 SH AX0 N
-recommendation R IH0 K AX0 M AX0 N D EY1 SH AX0 N
+recognition R EH2 K AX0 G N IH1 SH AX0 N
+recommendation R EH2 K AX0 M AX0 N D EY1 SH AX0 N
 reconcile R IH0 K AX0 N S AY1 L
 reconnects R IH0 K AX0 N EH1 K T S
 recreational R IY2 K R IY1 SH AX0 N AX0 L
@@ -3195,18 +3205,18 @@ redondo R IH0 D OH1 N D OW0
 reduction R IH0 D AH1 K SH AX0 N
 reed's R IY1 D Z
 reesjones R IY1 S JH OW2 N Z
-referenced R IH1 F R AX0 N S T
-references R IH1 F R AX0 N S IH0 Z
+referenced R EH1 F R AX0 N S T
+references R EH1 F R AX0 N S Z
 referral R IH1 F R AX0 L
-referring R IH1 F R IH0 NG
+referring R IH0 F ER1 R IH0 NG
 refinery R IH0 F IH1 N AX0 R IY0
 refractories R IH0 F R AE1 K T AX0 R IY0 Z
 refugee R IH0 F Y UW1 JH IY0
 rega R IY1 G AX0
 regarding R IH0 G AA1 D IH0 NG
 regimens R IH1 JH IH0 M AX0 N Z
-region R IH1 JH AX0 N
-regions R IH1 JH AX0 N Z
+region R IY1 JH AX0 N
+regions R IY1 JH AX0 N Z
 registry R IH1 JH IH0 S T R IY0
 regularly R EH1 G Y UH0 L AX0 L IY0
 regulars R EH1 G Y UH0 L AA2 Z
@@ -3224,12 +3234,12 @@ release R IH0 L IY1 S
 relevant R EH1 L IH0 V AX0 N T
 reliance R IH1 L IA0 N S
 relic R EH1 L IH0 K
-relied R IH1 L IY0 D
+relied R IH0 L AY1 D
 reload R IH0 L OW1 D
 remaining R IH0 M EY1 N IH0 NG
 remaley R IH0 M EY1 L IY0
 remedy R IH1 M IH0 D IY0
-reminder R IH1 M IH0 N D AX0
+reminder R IH0 M AY1 N D AX0
 reminisces R IH1 M IH0 N IH0 S IH0 Z
 remove R IH0 M UW1 V
 remunerate R IH0 M UW1 N AX0 R EY2 T
@@ -3247,7 +3257,7 @@ repo R IY1 P OW0
 report R IH0 P AO1 T
 reportorial R IH0 P AO2 T AO1 R IA0 L
 repository R IH1 P AX0 Z IH0 T AX0 R IY0
-represents R IY1 P R IH0 Z AX0 N T S
+represents R EH2 P R IH0 Z EH1 N T S
 reprint R IY1 P R IH0 N T
 reprise R IY2 P R AY1 Z
 reproductive R IY2 P R AX0 D AH1 K T IH0 V
@@ -3256,16 +3266,16 @@ requested R IH0 K W EH1 S T IH0 D
 rescue R EH1 S K Y UW0
 rescuers R IH1 S K W AX0 Z
 resemble R IH0 Z EH1 M B AX0 L
-resentment R IH1 Z AX0 N T M AX0 N T
+resentment R IH0 Z EH1 N T M AX0 N T
 reservists R IH0 Z ER1 V IH0 S T S
-resident R IH1 Z IH0 D AX0 N T
+resident R EH1 Z IH0 D AX0 N T
 resnik R IH1 S N IH0 K
-resort R IH1 Z AX0 T
+resort R IH0 Z AO1 T
 responds R IH0 S P OH1 N D Z
 responses R IH0 S P OH1 N S IH0 Z
 responsible R IH0 S P OH1 N S IH0 B AX0 L
 resting R EH1 S T IH0 NG
-restored R IH1 S T AX0 D
+restored R IH0 S T AO1 D
 restores R IH1 S T AX0 Z
 restriction R IH0 S T R IH1 K SH AX0 N
 restructuring R IH0 S T R AH1 K CH AX0 R IH0 NG
@@ -3274,16 +3284,16 @@ retained R IH0 T EY1 N D
 retinoid R EH2 T IH0 N OY1 D
 retire R IH0 T AY1 AX0
 retrench R IY1 T R AX0 N CH
-retrieve R IY2 T R IY1 V
+retrieve R IH0 T R IY1 V
 returns R IH0 T ER1 N Z
 retzloff R EH2 T S L OH1 F
-reunion R Y UW1 N Y AX0 N
+reunion R IY0 Y UW1 N Y AX0 N
 reveal R IH0 V IY1 L
 reveals R IH0 V IY1 L Z
 revelations R EH2 V AX0 L EY1 SH AX0 N Z
-reverend R IH0 V R EH1 N D
+reverend R EH1 V R AX0 N D
 reversers R IH0 V ER1 S AX0 Z
-review R IH0 V IY0 Y UW1
+review R IH0 V Y UW1
 revoke R IH0 V OW1 K
 revolutionary R EH2 V AX0 L UW1 SH AX0 N AX0 R IY0
 reword R IH0 W ER1 D
@@ -3384,21 +3394,21 @@ saint S EY1 N T
 sakina S AE2 K IY1 N AX0
 salay S AX0 L EY1
 sales S EY1 L Z
-saling S EY1 L IH0 NG
+saling S AE1 L IH0 NG
 salome S AX1 L AX0 M
 salon S AE1 L AX0 N
 salt S OH1 L T
 salvador's S AE1 L V AX0 D AX0 Z
-salvation S AE2 L V EY1 SH AX0 N
+salvation S AX0 L V EY1 SH AX0 N
 salzhauer S AO1 L Z AW2 AX0
 sammet S AE1 M IH0 T
 sammy S AE1 M IY0
-samuel's S AE1 M W L Z
-samurai S AX0 M AX0 R AY1
+samuel's S AE1 M Y UA0 L Z
+samurai S AE1 M Y UH0 R AY2
 sanction S AE1 NG K SH AX0 N
 sandbags S AE1 N D B AE2 G Z
 sandmann S AE1 N D M AX0 N
-sandra S AE1 N D R AX0
+sandra S AA1 N D R AX0
 sandy S AE1 N D IY0
 sanhedrin S AE2 N HH EH1 D R IH0 N
 santa S AE1 N T AX0
@@ -3438,8 +3448,8 @@ schmertz SH M AX1 T S
 schneberger SH N B AX1 G AX0
 schnurr SH N AH2 ER1
 schoepp SH OW1
-scholarship SH AX0 L AX0 SH IH1 P
-scholarships SH AX0 L AX0 SH IH1 P S
+scholarship S K OH1 L AX0 SH IH2 P
+scholarships S K OH1 L AX0 SH IH2 P S
 schoolboys S K UW2 L B OY1 Z
 schrack SH R AE1 K
 schroder SH R OW1 D AX0
@@ -3481,7 +3491,7 @@ sega S IY1 G AX0
 segregation S EH2 G R IH0 G EY1 SH AX0 N
 seifried S AY1 F R IY0 D
 seiyu S AY1 Y UW0
-seize S AY1 Z
+seize S IY1 Z
 select S IH0 L EH1 K T
 selected S IH0 L EH1 K T IH0 D
 selia S EH1 L IA0
@@ -3496,8 +3506,9 @@ sensors S EH1 N S AX0 Z
 sentence S EH1 N T AX0 N S
 sentenced S EH1 N T AX0 N S T
 sephardim S EH2 F AA1 D IH0 M
-sequence S IH1 K W AX0 N S
-sequences S IH1 K W AX0 N S IH0 Z
+sequence S IY1 K W AX0 N S
+sequences S IY1 K W AX0 N S Z
+sequins S IY1 K W IH0 N Z
 sequoias S IY2 K W OY1 IA0 AX0 Z
 serbia S ER1 B IA0
 serf S ER1 F
@@ -3507,7 +3518,7 @@ servo S ER1 V OW0
 settlement S EH1 T AX0 L M AX0 N T
 settlers' S EH1 T L AX0 Z
 seventeen S EH1 V AX0 N T IY0 N
-severe S EH1 V
+severe S AX0 V IA1
 severity S EH1 V AX0 R IH0 T IY0
 sevruga S EH2 V R UW1 G AX0
 sgroi S G R OY1 IY0
@@ -3528,7 +3539,7 @@ shear SH IA1
 shearn SH ER1 N
 sheen SH IY2 IY1 N
 sheens SH IY1 N Z
-sheet SH IY2 IY1 T
+sheet SH IY1 T
 sheffield SH EH1 F IY2 L D
 sheik SH AY1 K
 sheldahl SH EH1 L D AE2 L
@@ -3555,7 +3566,7 @@ short SH AO1 T
 shortcuts SH AO1 T K AH2 T S
 shortterm SH AO1 T AX0 M
 shouted SH AW1 T IH0 D
-shovel SH OW1 V AX0 L
+shovel SH AH1 V AX0 L
 showcased SH OW2 K EY1 S T
 shrewdness SH R EH1 F D N IH0 S
 shrum SH R AX1 M
@@ -3647,12 +3658,12 @@ someday S AH1 M D EY2
 sondheim's S OH2 N D AY1 M Z
 sonogram S OH1 N AX0 G R AX0 M
 sophie S OW1 F IY0
-sophisticated S OH2 F IH1 S T IH0 K EY2 T IH0 D
+sophisticated S AX0 F IH1 S T IH0 K EY2 T IH0 D
 sophomore S OH1 F AX0 M AO0
 sorkin S AO1 K IH0 N
 sorts S AO1 T S
 sotelo S OW2 T EH1 L OW0
-soured S D
+soured S AW1 AX0 D
 south S AW1 TH
 southampton S AW2 TH AE1 M P T AX0 N
 southpaw S AW1 TH P AO2
@@ -3681,7 +3692,7 @@ spirituality S P IH2 R IH0 CH UA0 AE1 L IH0 T IY0
 splice S P L AY1 S
 splichal S P L IH1 CH AX0 L
 spokesmen S P OW2 K EH1 Z M AX0 N
-sponged S P OH1 N JH D
+sponged S P AH1 N JH D
 spook S P UH1 K
 sportsmanship S P AO1 T S M AX0 N SH IH2 P
 spratlin S P R AE1 T L IH0 N
@@ -3706,10 +3717,12 @@ standing S T AE1 N D IH0 NG
 standings S T AE1 N D IH0 NG Z
 standstill S T AE1 N D S T IH2 L
 stanmore S T AE1 N M AO0
+starbug S T AA1 B AH2 G
 starck S T AA1 K
 stark S T AA1 K
 starodubstev S T AX0 R AX0 D AH2 B S T EH1 V
 starter S T AA1 T AX0
+stasis S T EY1 S IH0 S
 stateless S T EY1 T L IH0 S
 stating S T EY1 T IH0 NG
 statuesque S T AX1 CH W S K
@@ -3730,7 +3743,7 @@ stereotype S T EH1 R IH0 OW0 T AY2 P
 sterilise S T EH1 R IH0 L AY2 Z
 stethoscopes S T EH1 TH AX0 S K OW2 P S
 steve S T IY1 V
-stew S T EH2 Y UA1
+stew S T Y UW1
 stibel S T AY1 B AX0 L
 stickers S T IH1 K AX0 Z
 stiffener S T IH1 F AX0 N AX0
@@ -3766,7 +3779,7 @@ strough S T R
 strove S T R OW1 V
 structural S T R AH1 K CH AX0 R AX0 L
 strung S T R AH1 NG
-stuart S T UA0 AA1 T
+stuart S T Y UA1 T
 stubborn S T AH1 B AX0 N
 stubbornly S T AH1 B AX0 N L IY0
 stuffs S T AH1 F S
@@ -3781,7 +3794,7 @@ subkingdom S AX0 B K IH1 NG D AX0 M
 sublime S AX0 B L AY1 M
 subs S AH1 B Z
 subscribers S AX0 B S K R AY1 B AX0 Z
-substance S AX1 B S T AX0 N S
+substance S AH1 B S T AX0 N S
 substantive S AX0 B S T AX0 N T IH1 V
 substitution S AH2 B S T IH0 T Y UW1 SH AX0 N
 subzero S AX0 B Z EH1 R OW0
@@ -3804,7 +3817,7 @@ sunburn S AH1 N B AX0 N
 sunflowers S AH1 N F L AW2 AX0 Z
 suntrust's S AH1 N T R AH2 S T S
 superfluous S UW1 P AX0 F L S
-superintendent S UW2 P AX0 R IH2 N T EH1 N D AX0 N T
+superintendent S UW2 P AX0 R IH0 N T EH1 N D AX0 N T
 superregional S UW2 P AX0 R IY1 JH AX0 N AX0 L
 superseded S UW1 P AX0 S IH0 T IH0 D
 supplee S AX0 P L IY1
@@ -3814,7 +3827,7 @@ surely SH AO1 L IY0
 surfaced S ER1 F IH0 S T
 surfing S ER1 F IH0 NG
 surprised S AX0 P R AY1 Z D
-surprises S AX0 P R AY1 Z Z
+surprises S AX0 P R AY1 Z IH0 Z
 surprisingly S ER1 P R AY2 Z IH0 NG L IY0
 surrency S AX0 AX0 AX0 N S IY1
 survival S AX0 V AY1 V AX0 L
@@ -3825,7 +3838,7 @@ swadley S W OH1 D L IY0
 swanton S W OH1 N T AX0 N
 swarm S W AO1 M
 swatow S W AE1 T OW0
-sweden S W EH1 D AX0 N
+sweden S W IY1 D AX0 N
 sweeper S W IY1 P AX0
 sweetheart S W IY1 T HH AA2 T
 swept S W EH1 P T
@@ -3873,7 +3886,7 @@ teach T IY1 CH
 teak T IY1 K
 teasing T IY1 Z IH0 NG
 technical T EH1 K N IH0 K AX0 L
-techniques T EH2 K N IY1 K S
+techniques T EH0 K N IY1 K S
 technologist T EH2 K N OH1 L AX0 JH IH0 S T
 teele T IY1 L
 tehran T EH1 R AX0 N
@@ -3910,7 +3923,7 @@ thassos TH AE1 S OW0 Z
 theatres TH IA1 T AX0 Z
 thede TH IY1 D
 theon TH IH1 AX0 N
-therefore DH EH2 R IH0 F AO1
+therefore DH EA1 F AO2
 therm TH AX1 M
 these DH IY1 Z
 thibedeau TH AY2 B IY1 D OW0
@@ -3950,10 +3963,11 @@ toenail T OW2 N EY1 L
 toes T OW1 Z
 togetherness T AX0 G EH1 DH AX0 N IH0 S
 tolerates T OH1 L AX0 R EY2 T S
-toll T OH1 L
+toll T OW1 L
 tomasi T AX0 M AE1 S IY0
 tomlin T OH1 M L IH0 N
-ton T OH1 N
+ton T AH1 N
+tones T OW1 N Z
 tonka's T OH1 NG K AX0 Z
 tonne T OH1 N
 toon T UW1 N
@@ -3992,12 +4006,12 @@ translator T R AE0 N S L EY1 T AX0
 transparency T R AE0 N S P EA1 R AX0 N S IY0
 transpire T R AE0 N S P AY1 AX0
 transpires T R AE0 N S P AY1 AX0 Z
-transplanted T R AE1 N S P L AX0 N T IH0 D
+transplanted T R AE1 N S P L AA2 N T IH0 D
 trappers T R AE1 P AX0 Z
 travelogue T R EY2 V L OW1 G
 treanor T R IY1 N AX0
 treasures T R EH1 ZH AX0 Z
-treasury T R IY1 ZH AX0 R IY0
+treasury T R EH1 ZH AX0 R IY0
 treatment T R IY1 T M AX0 N T
 treiber T R AY1 B AX0
 trenholm T R AX0 N HH OW1 M
@@ -4008,7 +4022,7 @@ triche T R IH1 CH
 tricky T R IH1 K IY0
 trillion T R IH1 L Y AX0 N
 triplex T R IH1 P L EH2 K S
-triumph T R AY2 AH1 M F
+triumph T R AY1 AX0 M F
 triumphal T R AY2 AH1 M F AX0 L
 trokel T R OW1 K AX0 L
 tropworld T R OH1 P W ER2 L D
@@ -4023,8 +4037,8 @@ tube T Y UW1 B
 tucks T AH1 K S
 tucson T AH1 K S AX0 N
 tudor T Y UW1 D AX0
-tuesday T UW1 S D
-tuesdays T UW2 S D EY1 Z
+tuesday T Y UW1 Z D IY0
+tuesdays T Y UW1 Z D IY0 Z
 tullio T AH1 L IH0 OW0
 tuna T Y UW1 N AX0
 tunas T Y UW1 N AX0 Z
@@ -4067,7 +4081,7 @@ underprivileged AH1 N D AX0 P R IH0 V IH0 L IH0 JH D
 undertones AH1 N D AX0 T OW2 N Z
 undetermining AH2 N D IH0 T ER1 M AY2 N IH0 NG
 uneconomic AH2 N K AX0 N OH1 M IH0 K
-unemployed AH2 N IH0 M P L OY1 D
+unemployed AH2 N EH0 M P L OY1 D
 unfathomable AH0 N F AE1 TH AX0 M AX0 B AX0 L
 unglue AH0 G L Y UW1
 unifil Y UW1 N IH0 F L
@@ -4077,7 +4091,7 @@ unitrin's Y UW1 N IH0 T R IH0 N Z
 universe Y UW1 N IH0 V ER2 S
 unlike AH0 N L AY1 K
 unloads AH0 N L OW1 D Z
-unlucky AH1 N L AX0 K IY0
+unlucky AH0 N L AH1 K IY0
 unorthodox AH2 N AO1 TH AX0 D AX0 K S
 unpredictable AH0 N P R EH1 D IH0 K T AX0 B AX0 L
 unqualified AH0 N K W OH1 L IH0 F AY2 D
@@ -4101,9 +4115,9 @@ utility Y UW2 T IH1 L IH0 T IY0
 utterance AH1 T AX0 R AX0 N S
 uyehara AY2 HH AA1 R AX0
 vacillating V AE1 S IH0 L EY2 T IH0 NG
-vagina V AE2 JH IY1 N AX0
+vagina V AX0 JH AY1 N AX0
 valadez V AE2 L AA1 D AX0 Z
-valentine V AX0 L AX0 N T IY1 N
+valentine V AE1 L AX0 N T AY2 N
 valeriano V AX0 L IA2 R IH0 AE1 N OW0
 validation V AE2 L IH0 D EY1 SH AX0 N
 vallez V AE1 L AX0 Z
@@ -4128,7 +4142,7 @@ vega V IY1 G AX0
 velcro V EH1 L K R OW0
 vencor V EH1 N K AO2
 vendor V EH1 N D AX0
-vengeance V EH1 N JH N S
+vengeance V EH1 N JH AX0 N S
 vent V EH1 N T
 ventech V EH1 N T EH2 K
 veranda V AX0 R AE1 N D AX0
@@ -4159,7 +4173,7 @@ vindicated V IH1 N D IH0 K EY2 T IH0 D
 vinyl V IH1 N AX0 L
 violates V AY1 AX0 L EY2 T S
 viral V AY1 R AX0 L
-virginia's V ER2 JH IH1 N IA0 Z
+virginia's V AX0 JH IH1 N Y AX0 Z
 viscounts V IH2 S K AW1 N T S
 visitors V IH1 Z IH0 T AX0 Z
 vitali V AY2 T AE1 L IY0
@@ -4170,7 +4184,7 @@ voght V OH1 T
 voice V OY1 S
 vold V OW1 L D
 voltage's V OW1 L T IH0 JH Z
-volunteers V OH2 L AH2 N T IA1 Z
+volunteers V OH2 L AX0 N T IA1 Z
 vonny V OH1 N IY0
 voter's V OH1 T AX0 Z
 vouchers V AW1 CH AX0 Z
@@ -4186,7 +4200,7 @@ waken W EY1 K AX0 N
 walbridge W AO1 L B R IH0 JH
 waldridge W AO1 L D R IH0 JH
 walkthrough W AO1 K TH R
-wallace W AO1 EY2 S
+wallace W OH1 L IH0 S
 wallo W AO1 OW0
 walthall W AO1 L TH AO2 L
 wandsworth W OH1 N D S W ER2 TH
@@ -4238,7 +4252,7 @@ whalley W AE1 L IY0
 what W OH1 T
 whatever W OH2 T EH1 V AX0
 wheelis W IY1 L IH0 S
-whereabouts W EH2 R IY1 AX0 B AW2 T S
+whereabouts W EA1 R AX0 B AW2 T S
 whey W IY1
 whiff W IH1 F
 while W AY1 L
